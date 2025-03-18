@@ -5,6 +5,8 @@ import IosSwiftIMG from "./images-tech/ios_swift_logo.png"
 import UiPathIMG from "./images-tech/ui_path_logo.png"
 import FlaskIMG from "./images-tech/Flask.jpg"
 import DjangoIMG from "./images-tech/django.png"
+import SpongbobGIF from "./images-tech/spongebob.gif"
+import Spongbob2GIF from "./images-tech/spongebob2.gif"
 
 export const Images = {
     Angular: AngularIMG,
@@ -14,4 +16,6 @@ export const Images = {
     UiPath: UiPathIMG,
     Flask: FlaskIMG,
     Django: DjangoIMG,
+    Spongebob: SpongbobGIF,
+    Spongebob2: Spongbob2GIF
 };
