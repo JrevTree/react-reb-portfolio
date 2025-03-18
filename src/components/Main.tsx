@@ -1,14 +1,16 @@
 import AboutMe from "./sections/AboutMe";
 import HeroSection from "./sections/HeroSection";
-import Projects from "./sections/Projects";
 import TechStack from "./sections/TechStack";
+import Hackathons from "./sections/Hackathons";
 
 const MainPage: React.FC = () => {
     return <>
-        <HeroSection/>
-        <AboutMe/>
-        <TechStack/>
-        <Projects/>
+        <div className="space-y-8">
+            <HeroSection />
+            <AboutMe />
+            <TechStack />
+            <Hackathons />
+        </div>
     </>
 }
 

@@ -24,7 +24,7 @@ const listBackEnd: TechCardProps[] = [
 
 const TechCard: React.FC<TechCardProps> = ({ title, imageUri }) => {
     return <>
-        <div className="flex flex-col items-center p-4 border rounded-lg shadow-md border-gray-400">
+        <div className="flex flex-col items-center p-4 border rounded-lg shadow-md border-gray-300 w-[120px] bg-white">
             <img src={imageUri} alt={title} className="w-12 h-12 object-contain mb-2" />
             <div className="text-[12px] font-semibold">{title}</div>
         </div>
