@@ -9,6 +9,12 @@ import SpongbobGIF from "./images-tech/spongebob.gif"
 import Spongbob2GIF from "./images-tech/spongebob2.gif"
 import Confetti from "./images-tech/confetti.gif"
 import React from "./images-tech/react.png"
+import AmazonSQSIMG from "./images-tech/amazon-sqs.png"
+import AmazonLambdaIMG from "./images-tech/amazon-lambda.png"
+import MsSql from "./images-tech/mssql.png"
+import PostgreSql from "./images-tech/postgresql.png"
+import CouchDb from "./images-tech/couchdb.png"
+
 
 export const Images = {
     Angular: AngularIMG,
@@ -21,5 +27,23 @@ export const Images = {
     Spongebob: SpongbobGIF,
     Spongebob2: Spongbob2GIF,
     Confetti: Confetti,
-    React: React
+    React: React,
+    AmazonSQS: AmazonSQSIMG,
+    AmazonLambda: AmazonLambdaIMG,
+    MsSql: MsSql,
+    PostgreSql: PostgreSql,
+    CouchDb: CouchDb
 };
+
+import FundlineLogin from "./fundline-media/login.png"
+import FundlineMain from "./fundline-media/main_page.png"
+import FundlineZoloz from "./fundline-media/zoloz.png"
+import FundlineGif from "./fundline-media/fundline_gif.gif"
+
+export const FundlineAssets = {
+    FundlineLogin: FundlineLogin,
+    FundlineMain: FundlineMain,
+    FundlineZoloz: FundlineZoloz,
+    FundlineGif: FundlineGif
+    
+}

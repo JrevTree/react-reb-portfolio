@@ -1,6 +1,6 @@
 
 
-import { Images } from "../../assets/images";
+import { Images } from "../../assets/Assets";
 
 
 interface TechCardProps {
@@ -14,13 +14,24 @@ const listFrontEnd: TechCardProps[] = [
     { title: 'ANGULAR', imageUri: Images.Angular },
     { title: 'FLUTTER', imageUri: Images.Flutter },
     { title: 'IOS SWIFT', imageUri: Images.IosSwift },
-    { title: 'UiPATH', imageUri: Images.UiPath },
+    // { title: 'UiPATH', imageUri: Images.UiPath },
 ]
 
 const listBackEnd: TechCardProps[] = [
     { title: 'FLASK', imageUri: Images.Flask },
     { title: 'ASP.NET', imageUri: Images.AspNet },
     { title: 'DJANGO', imageUri: Images.Django },
+]
+
+const listCloud: TechCardProps[] = [
+    { title: 'AMAZON SQS', imageUri: Images.AmazonSQS },
+    { title: 'AMAZON LAMBDA', imageUri: Images.AmazonLambda },
+]
+
+const listDatabase: TechCardProps[] = [
+    { title: 'POSTGRE SQL', imageUri: Images.PostgreSql },
+    { title: 'COUCH DB', imageUri: Images.CouchDb },
+    { title: 'MYSQL', imageUri: Images.MsSql },
 ]
 
 const TechCard: React.FC<TechCardProps> = ({ title, imageUri }) => {
@@ -39,7 +50,7 @@ const TechStack: React.FC = () => {
 
             <div className="mt-4">
                 <div className="flex flex-col items-start">
-                    <div className="font-bold text-[12px]">FRONT END:</div>
+                    <div className="font-bold text-[12px]">FRONT END</div>
                     <div className="flex flex-wrap gap-4 mt-2">
                         {listFrontEnd.map((tech, index) => (
                             <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
@@ -47,9 +58,25 @@ const TechStack: React.FC = () => {
                     </div>
                 </div>
                 <div className="flex flex-col items-start mt-4">
-                    <div className="font-bold text-[12px]">BACK END:</div>
+                    <div className="font-bold text-[12px]">BACK END</div>
                     <div className="flex flex-wrap gap-4 mt-2">
                         {listBackEnd.map((tech, index) => (
+                            <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
+                        ))}
+                    </div>
+                </div>
+                <div className="flex flex-col items-start mt-4">
+                    <div className="font-bold text-[12px]">CLOUD & BACKEND TECHNOLOGIES</div>
+                    <div className="flex flex-wrap gap-4 mt-2">
+                        {listCloud.map((tech, index) => (
+                            <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
+                        ))}
+                    </div>
+                </div>
+                <div className="flex flex-col items-start mt-4">
+                    <div className="font-bold text-[12px]">DATABASE</div>
+                    <div className="flex flex-wrap gap-4 mt-2">
+                        {listDatabase.map((tech, index) => (
                             <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
                         ))}
                     </div>

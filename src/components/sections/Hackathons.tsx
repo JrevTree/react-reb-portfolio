@@ -1,7 +1,7 @@
-import { Images } from "../../assets/images";
+import { Images } from "../../assets/Assets";
 import TechStack from "./TechStack";
 
-interface Hackathon {
+interface HackathonProps {
     title?: string;
     listImages?: string[],
     place?: string,
@@ -9,7 +9,7 @@ interface Hackathon {
     techStack?: string[]
 }
 
-const listHackathons: Hackathon[] = [
+const listHackathons: HackathonProps[] = [
     {
         title: "EnHack Hackathon for SMEs", place: "CHAMPION",
         techStack: ["FLUTTER", "REACT"], description: "The Enstack 'Enhack' Hackathon is not your average coding competition. It's an electrifying 48-hour coding marathon filled with fun, food, and camaraderie. We're here to show small businesses some serious love and turn your ideas into impactful solutions that make a positive difference for Filipino SMEs."
@@ -27,15 +27,11 @@ const listHackathons: Hackathon[] = [
 
 ]
 
-const HackathonCard: React.FC<Hackathon> = ({
-    title,
-    listImages,
-    place,
-    description,
-    techStack = [],
-}) => {
+const HackathonCard: React.FC<HackathonProps> = (props) => {
+    const { title, place, description, techStack = [] } = props;
+
     return <>
-        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start mt-4 space-y-2 ">
+        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start mt-4 space-y-2 h-[390px]">
             <div className="items-start flex flex-col">
                 <div className="text-[16px] font-semibold">{title}</div>
                 <div className="flex flex-row items-center">
@@ -44,13 +40,13 @@ const HackathonCard: React.FC<Hackathon> = ({
                 </div>
             </div>
             <img src={Images.Spongebob2} alt={title} className="h-50 mb-2 self-center w-full" />
-            {techStack.length != 0 &&  <div className="text-[12px] flex flex-col items-start">
+            {techStack.length != 0 && <div className="text-[12px] flex flex-col items-start">
                 <div className="text-blue-500 font-bold">Tech Stack</div>
                 <div className="flex flex-wrap">
                     <div className="font-bold">{techStack.join(", ")}</div>
                 </div>
             </div>}
-            <div className="text-left text-[12px]">{
+            <div className="text-left text-[12px] line-clamp-3 overflow-hidden text-ellipsis">{
                 description != null ? description : "JUST HACKATHON WE JOINED"
             }</div>
         </div>

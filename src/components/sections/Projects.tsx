@@ -1,7 +1,175 @@
+import { Images, FundlineAssets } from "../../assets/Assets";
+import React from "react";
+import Slider from "react-slick";
+
+interface MediaProps {
+    title?: string,
+    type: string,
+    src: string,
+}
+
+interface ProjectProps {
+    title?: string;
+    listImages?: MediaProps[],
+    place?: string,
+    description?: string,
+    techStack?: string[]
+}
+
+const listProjects: ProjectProps[] = [
+    {
+        title: "FUNDLINE",
+        techStack: ["FLUTTER", "FIREBASE", "ASP.NET"],
+        description: "Loaning mobile application for Fundline Corporation.",
+        listImages: [
+            {
+                type: "image",
+                src: FundlineAssets.FundlineLogin
+            },
+            {
+                type: "image",
+                src: FundlineAssets.FundlineMain
+            },
+            {
+                type: "image",
+                src: FundlineAssets.FundlineZoloz
+            },
+            {
+                type: "image",
+                src: FundlineAssets.FundlineGif
+            }
+        ]
+    },
+    {
+        title: "MOBILE ESS",
+        techStack: ["FLUTTER", "FIREBASE", "ASP.NET"],
+        description: "Loaning mobile application for Fundline Corporation.",
+        listImages: [
+            {
+                type: "image",
+                src: FundlineAssets.FundlineLogin
+            },
+            {
+                type: "image",
+                src: FundlineAssets.FundlineMain
+            },
+            {
+                type: "image",
+                src: FundlineAssets.FundlineZoloz
+            },
+            {
+                type: "image",
+                src: FundlineAssets.FundlineGif
+            }
+        ]
+    },
+    {
+        title: "KONSULTA MD",
+        techStack: ["IOS SWIFT", "FIREBASE"],
+        description: "Loaning mobile application for Fundline Corporation."
+    },
+    {
+        title: "GLOBE ONE",
+        techStack: ["IOS SWIFT", "FIREBASE"],
+        description: "Loaning mobile application for Fundline Corporation."
+    },
+    {
+        title: "GLOBE ONE",
+        techStack: ["IOS SWIFT", "FIREBASE"],
+        description: "Loaning mobile application for Fundline Corporation."
+    },
+    {
+        title: "GLOBE ONE",
+        techStack: ["IOS SWIFT", "FIREBASE"],
+        description: "Loaning mobile application for Fundline Corporation."
+    }
+]
+
+const settings = {
+    dots: true,
+    infinite: true,
+    speed: 500,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 2000,
+    arrows: true,
+};
+
+const ProjectCard: React.FC<ProjectProps> = ({
+    title,
+    listImages,
+    place,
+    description,
+    techStack = [],
+}) => {
+
+
+    return <>
+        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start mt-4 space-y-2 h-[470px]">
+            <div className="items-start flex flex-col">
+                <div className="text-[16px] font-semibold">{title}</div>
+                <div className="flex flex-row items-center">
+                    <div className="text-[16px] font-semibold text-yellow-800">{place}</div>
+                    {/* {place == "CHAMPION" && <img src={Images.Confetti} className="h-7" />} */}
+                </div>
+            </div>
+            {
+                listImages == null &&
+                <img src={Images.Spongebob2} alt={title} className="h-70 mb-2 self-center w-full" />
+            }
+            <div className="w-full max-w-3xl mx-auto ">
+                <Slider {...settings}>
+                    {listImages?.map((item, index) => (
+                        <div key={index} className="flex justify-center items-center">
+                            {
+                                item.type == 'image' &&
+                                <img
+                                    src={item.src}
+                                    alt={`Slide ${index}`}
+                                    className="w-auto h-64 object-contain mx-auto"
+                                />
+                            }
+                            {
+                                item.type == 'video' &&
+                                <video
+                                    controls
+                                    className="w-full h-64 rounded-lg"
+                                >
+                                    <source src={item.src} type="video/mp4" />
+                                    Your browser does not support the video tag.
+                                </video>
+                            }
+
+                        </div>
+                    ))}
+                </Slider>
+            </div>
+            {techStack.length != 0 && <div className="text-[12px] flex flex-col items-start">
+                <div className="text-blue-500 font-bold">Tech Stack</div>
+                <div className="flex flex-wrap">
+                    <div className="font-bold">{techStack.join(", ")}</div>
+                </div>
+            </div>}
+            <div className="text-left text-[12px]">{
+                description != null ? description : "JUST HACKATHON WE JOINED"
+            }</div>
+        </div>
+    </>
+}
+
+
 const Projects: React.FC = () => {
     return <>
-        <div>
-            <div>PROJECTS</div>
+        <div className="flex flex-col">
+            <div className="font-bold text-left">PROJECTS</div>
+            <div className="font-bold text-yellow-800 "></div>
+            <div className="grid grid-cols-2 gap-4 items-start">
+                {listProjects.map((item, index) => (
+                    <ProjectCard key={index} title={item.title} place={item.place} description={item.description} techStack={item.techStack}
+                        listImages={item.listImages} />
+                ))}
+            </div>
         </div>
     </>
 }
