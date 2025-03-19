@@ -1,4 +1,4 @@
-import { Images, FundlineAssets } from "../../assets/Assets";
+import { Images, FundlineAssets, MobileESSAssets } from "../../assets/Assets";
 import React from "react";
 import Slider from "react-slick";
 
@@ -42,24 +42,20 @@ const listProjects: ProjectProps[] = [
     },
     {
         title: "MOBILE ESS",
-        techStack: ["FLUTTER", "FIREBASE", "ASP.NET"],
-        description: "Loaning mobile application for Fundline Corporation.",
+        techStack: ["FLUTTER", "FIREBASE", "ASP.NET", "GOOGLE MAPS & API"],
+        description: "Employee Self Service, manages employees time logs, leave requests, and employee files",
         listImages: [
             {
                 type: "image",
-                src: FundlineAssets.FundlineLogin
+                src: MobileESSAssets.MobileESSSideBar
             },
             {
                 type: "image",
-                src: FundlineAssets.FundlineMain
+                src: MobileESSAssets.MobileESSRequest
             },
             {
                 type: "image",
-                src: FundlineAssets.FundlineZoloz
-            },
-            {
-                type: "image",
-                src: FundlineAssets.FundlineGif
+                src: MobileESSAssets.MobileESSFilter
             }
         ]
     },
@@ -106,7 +102,7 @@ const ProjectCard: React.FC<ProjectProps> = ({
 
 
     return <>
-        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start mt-4 space-y-2 h-[470px]">
+        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[590px]">
             <div className="items-start flex flex-col">
                 <div className="text-[16px] font-semibold">{title}</div>
                 <div className="flex flex-row items-center">
@@ -116,9 +112,9 @@ const ProjectCard: React.FC<ProjectProps> = ({
             </div>
             {
                 listImages == null &&
-                <img src={Images.Spongebob2} alt={title} className="h-70 mb-2 self-center w-full" />
+                <img src={Images.Spongebob2} alt={title} className="h-100 mb-2 self-center w-full" />
             }
-            <div className="w-full max-w-3xl mx-auto ">
+            <div className="w-full max-w-3xl ">
                 <Slider {...settings}>
                     {listImages?.map((item, index) => (
                         <div key={index} className="flex justify-center items-center">
@@ -127,14 +123,14 @@ const ProjectCard: React.FC<ProjectProps> = ({
                                 <img
                                     src={item.src}
                                     alt={`Slide ${index}`}
-                                    className="w-auto h-64 object-contain mx-auto"
+                                    className="w-auto h-100 object-contain mx-auto"
                                 />
                             }
                             {
                                 item.type == 'video' &&
                                 <video
                                     controls
-                                    className="w-full h-64 rounded-lg"
+                                    className="w-full h-100 rounded-lg"
                                 >
                                     <source src={item.src} type="video/mp4" />
                                     Your browser does not support the video tag.

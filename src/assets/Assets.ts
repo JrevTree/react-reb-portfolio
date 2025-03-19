@@ -45,5 +45,15 @@ export const FundlineAssets = {
     FundlineMain: FundlineMain,
     FundlineZoloz: FundlineZoloz,
     FundlineGif: FundlineGif
-    
+
+}
+
+import MobileESSFilter from "./mobile-ess-media/filter.png"
+import MobileESSRequest from "./mobile-ess-media/list_request.png"
+import MobileESSSideBar from "./mobile-ess-media/side_bar.png"
+
+export const MobileESSAssets = {
+    MobileESSFilter: MobileESSFilter,
+    MobileESSRequest: MobileESSRequest,
+    MobileESSSideBar: MobileESSSideBar
 }

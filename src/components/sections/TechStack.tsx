@@ -36,7 +36,7 @@ const listDatabase: TechCardProps[] = [
 
 const TechCard: React.FC<TechCardProps> = ({ title, imageUri }) => {
     return <>
-        <div className="flex flex-col items-center p-4 border rounded-lg shadow-md border-gray-300 w-[120px] bg-white">
+        <div className="flex flex-col items-center p-4 border rounded-lg shadow-md border-gray-300 w-[120px] h-[120px] bg-white">
             <img src={imageUri} alt={title} className="w-12 h-12 object-contain mb-2" />
             <div className="text-[12px] font-semibold">{title}</div>
         </div>
@@ -48,8 +48,8 @@ const TechStack: React.FC = () => {
         <div className="flex flex-col items-start">
             <div className="font-bold">TECH STACK</div>
 
-            <div className="mt-4">
-                <div className="flex flex-col items-start">
+            <div className="mt-2 flex flex-row">
+                <div className="flex flex-col items-start w-full ">
                     <div className="font-bold text-[12px]">FRONT END</div>
                     <div className="flex flex-wrap gap-4 mt-2">
                         {listFrontEnd.map((tech, index) => (
@@ -57,7 +57,7 @@ const TechStack: React.FC = () => {
                         ))}
                     </div>
                 </div>
-                <div className="flex flex-col items-start mt-4">
+                <div className="flex flex-col items-start w-full">
                     <div className="font-bold text-[12px]">BACK END</div>
                     <div className="flex flex-wrap gap-4 mt-2">
                         {listBackEnd.map((tech, index) => (
@@ -65,7 +65,7 @@ const TechStack: React.FC = () => {
                         ))}
                     </div>
                 </div>
-                <div className="flex flex-col items-start mt-4">
+                <div className="flex flex-col items-start w-full ">
                     <div className="font-bold text-[12px]">CLOUD & BACKEND TECHNOLOGIES</div>
                     <div className="flex flex-wrap gap-4 mt-2">
                         {listCloud.map((tech, index) => (
@@ -73,7 +73,7 @@ const TechStack: React.FC = () => {
                         ))}
                     </div>
                 </div>
-                <div className="flex flex-col items-start mt-4">
+                <div className="flex flex-col items-start w-full">
                     <div className="font-bold text-[12px]">DATABASE</div>
                     <div className="flex flex-wrap gap-4 mt-2">
                         {listDatabase.map((tech, index) => (

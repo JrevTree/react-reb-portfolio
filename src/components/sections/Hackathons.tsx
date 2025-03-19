@@ -31,7 +31,7 @@ const HackathonCard: React.FC<HackathonProps> = (props) => {
     const { title, place, description, techStack = [] } = props;
 
     return <>
-        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start mt-4 space-y-2 h-[390px]">
+        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[390px]">
             <div className="items-start flex flex-col">
                 <div className="text-[16px] font-semibold">{title}</div>
                 <div className="flex flex-row items-center">
