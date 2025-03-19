@@ -10,6 +10,7 @@ interface TechCardProps {
 
 
 const listFrontEnd: TechCardProps[] = [
+    { title: 'REACT JS', imageUri: Images.React },
     { title: 'ANGULAR', imageUri: Images.Angular },
     { title: 'FLUTTER', imageUri: Images.Flutter },
     { title: 'IOS SWIFT', imageUri: Images.IosSwift },

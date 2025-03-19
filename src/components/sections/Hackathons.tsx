@@ -15,7 +15,7 @@ const listHackathons: Hackathon[] = [
         techStack: ["FLUTTER", "REACT"], description: "The Enstack 'Enhack' Hackathon is not your average coding competition. It's an electrifying 48-hour coding marathon filled with fun, food, and camaraderie. We're here to show small businesses some serious love and turn your ideas into impactful solutions that make a positive difference for Filipino SMEs."
     },
     { title: "AI4ALLMINDS Hackathon", place: "CHAMPION" },
-    { title: "The Blokc Web 3 Hackathon", place: "TOP 5" },
+    { title: "The Blokc Web 3 Hackathon", place: "3rd PLACE" },
     { title: "Ark of Dreams and Ateneo Web3 Hack", place: "CHAMPION" },
     { title: "Xircus Web 3 Hackathon", place: "CHAMPION" },
     { title: "Indigitous Hack", place: "3rd PLACE", description: "Indigitous #HACK is a global, mission-focused hackathon that brings together people to collaborate and innovate, using technology to take the Gospel to new people, places, and spaces, with the goal of advancing God's Kingdom through digital solutions. " },
@@ -40,7 +40,7 @@ const HackathonCard: React.FC<Hackathon> = ({
                 <div className="text-[16px] font-semibold">{title}</div>
                 <div className="flex flex-row items-center">
                     <div className="text-[16px] font-semibold text-yellow-800">{place}</div>
-                    {place == "CHAMPION" && <img src={Images.Confetti} className="h-7" />}
+                    {/* {place == "CHAMPION" && <img src={Images.Confetti} className="h-7" />} */}
                 </div>
             </div>
             <img src={Images.Spongebob2} alt={title} className="h-50 mb-2 self-center w-full" />
