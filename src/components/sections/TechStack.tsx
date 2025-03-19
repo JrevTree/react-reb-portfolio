@@ -45,8 +45,8 @@ const TechCard: React.FC<TechCardProps> = ({ title, imageUri }) => {
 
 const TechStack: React.FC = () => {
     return <>
-        <div className="flex flex-col items-start">
-            <div className="font-bold">TECH STACK</div>
+        <div className="flex flex-col items-start ">
+            <div className="font-bold text-[24px]">TECH STACK</div>
 
             <div className="mt-2 flex flex-row">
                 <div className="flex flex-col items-start w-full ">

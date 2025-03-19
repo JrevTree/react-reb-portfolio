@@ -56,7 +56,7 @@ const Hackathons: React.FC = () => {
     return <>
         <div className="items-start flex flex-col">
 
-            <div className="font-bold">HACKATHONS</div>
+            <div className="font-bold text-[24px]">HACKATHONS</div>
             <div className="font-bold text-yellow-800 ">4x CHAMPION</div>
             <div className="grid grid-cols-3 gap-4 items-start">
                 {listHackathons.map((item, index) => (

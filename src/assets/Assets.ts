@@ -14,7 +14,7 @@ import AmazonLambdaIMG from "./images-tech/amazon-lambda.png"
 import MsSql from "./images-tech/mssql.png"
 import PostgreSql from "./images-tech/postgresql.png"
 import CouchDb from "./images-tech/couchdb.png"
-
+import Groot from "./general/groot.png"
 
 export const Images = {
     Angular: AngularIMG,
@@ -32,7 +32,8 @@ export const Images = {
     AmazonLambda: AmazonLambdaIMG,
     MsSql: MsSql,
     PostgreSql: PostgreSql,
-    CouchDb: CouchDb
+    CouchDb: CouchDb,
+    Groot: Groot
 };
 
 import FundlineLogin from "./fundline-media/login.png"

@@ -1,14 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap');
+
 @import "slick-carousel/slick/slick.css";
 @import "slick-carousel/slick/slick-theme.css";
 :root {
-  font-family: 'Montserrat', sans-serif; 
+  font-family: 'Space Grotesk', sans-serif; 
   line-height: 1.5;
-  font-weight: 400;
+  font-weight: 00;
 
   color-scheme: light dark;
   color:black;
-  background-color: #F9FAFB;
+  background-color: #f1f5f9;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
