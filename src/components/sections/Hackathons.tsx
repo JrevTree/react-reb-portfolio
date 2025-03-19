@@ -1,5 +1,4 @@
 import { Images } from "../../assets/Assets";
-import TechStack from "./TechStack";
 
 interface HackathonProps {
     title?: string;
