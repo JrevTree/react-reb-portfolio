@@ -13,7 +13,7 @@ const AboutMe: React.FC = () => {
                         FULL STACK DEVELOPER
                     </div>
                     <div className="text-justify">
-                        Hey there! I'm John Rev Puno, a passionate Full-Stack Developer focused on building efficient, scalable, and user-friendly applications. I enjoy solving real-world problems through technology and continuously learning new ways to improve my craft.
+                        Hey there! I'm John Rev Puno, Full-Stack Developer focused on building efficient, scalable, and user-friendly applications. I enjoy solving real-world problems through technology and continuously learning new ways to improve my craft.
                     </div>
                 </div>
                 <div className="w-1/2 items-center flex-row">

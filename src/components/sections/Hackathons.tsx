@@ -10,6 +10,10 @@ interface HackathonProps {
 
 const listHackathons: HackathonProps[] = [
     {
+        title: "CONNEXT HACKATHON", place: "2nd PLACE",
+        techStack: ["FLUTTER", "REACT"], description: "The Enstack 'Enhack' Hackathon is not your average coding competition. It's an electrifying 48-hour coding marathon filled with fun, food, and camaraderie. We're here to show small businesses some serious love and turn your ideas into impactful solutions that make a positive difference for Filipino SMEs."
+    },
+    {
         title: "EnHack Hackathon for SMEs", place: "CHAMPION",
         techStack: ["FLUTTER", "REACT"], description: "The Enstack 'Enhack' Hackathon is not your average coding competition. It's an electrifying 48-hour coding marathon filled with fun, food, and camaraderie. We're here to show small businesses some serious love and turn your ideas into impactful solutions that make a positive difference for Filipino SMEs."
     },
@@ -54,16 +58,16 @@ const HackathonCard: React.FC<HackathonProps> = (props) => {
 
 const Hackathons: React.FC = () => {
     return <>
-        <div className="items-start flex flex-col">
-
-            <div className="font-bold text-[24px]">HACKATHONS</div>
-            <div className="font-bold text-yellow-800 ">4x CHAMPION</div>
+        <div className="items-start flex flex-col space-y-2">
+            <div className="flex flex-row space-x-2">
+                <div className="font-bold text-[24px]">HACKATHONS</div>
+                <div className="font-bold text-yellow-700 text-[16px] flex items-center">[ 4x CHAMPION ]</div>
+            </div>
             <div className="grid grid-cols-3 gap-4 items-start">
                 {listHackathons.map((item, index) => (
                     <HackathonCard key={index} title={item.title} place={item.place} description={item.description} techStack={item.techStack} />
                 ))}
             </div>
-
         </div>
     </>
 }

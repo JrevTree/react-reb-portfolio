@@ -98,14 +98,14 @@ const listProjects: ProjectProps[] = [
         ]
     },
     {
-        title: "GLOBE ONE",
-        techStack: ["IOS SWIFT", "FIREBASE"],
-        description: "Loaning mobile application for Fundline Corporation."
+        title: "FANHUB",
+        techStack: ["FLUTTER", "FIREBASE", "REACT JS"],
+        description: "Ultimate fan destination."
     },
     {
         title: "GLOBE ONE",
         techStack: ["IOS SWIFT", "FIREBASE"],
-        description: "Loaning mobile application for Fundline Corporation."
+        description: "GlobeOne is Globe Telecom's digital companion app that allows customers to manage their Globe and TM accounts, including prepaid, postpaid, and broadband, in one place."
     }
 
 ]
@@ -133,7 +133,7 @@ const ProjectCard: React.FC<ProjectProps> = ({
     return <>
         <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[590px]">
             <div className="items-start flex flex-col">
-                <div className="text-[16px] font-semibold">{title}</div>
+                <div className="text-[18px] font-semibold">{title}</div>
                 <div className="flex flex-row items-center">
                     <div className="text-[16px] font-semibold text-yellow-800">{place}</div>
                     {/* {place == "CHAMPION" && <img src={Images.Confetti} className="h-7" />} */}
@@ -171,9 +171,9 @@ const ProjectCard: React.FC<ProjectProps> = ({
                 </Slider>
             </div>
             {techStack.length != 0 && <div className="text-[12px] flex flex-col items-start">
-                <div className="text-blue-500 font-bold">Tech Stack</div>
+                <div className="text-blue-500 font-bold text-[14px]">Tech Stack</div>
                 <div className="flex flex-wrap">
-                    <div className="font-bold">{techStack.join(", ")}</div>
+                    <div className="font-bold text-[14px]">{techStack.join(", ")}</div>
                 </div>
             </div>}
             <div className="text-left text-[12px]">{
@@ -186,8 +186,8 @@ const ProjectCard: React.FC<ProjectProps> = ({
 
 const Projects: React.FC = () => {
     return <>
-        <div className="flex flex-col">
-            <div className="font-bold text-left  text-[24px]">PROJECTS</div>
+        <div className="flex flex-col space-y-2">
+            <div className="font-bold text-left text-[24px]">PROJECTS</div>
             <div className="font-bold text-yellow-800 "></div>
             <div className="grid grid-cols-2 gap-4 items-start">
                 {listProjects.map((item, index) => (
