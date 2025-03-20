@@ -58,3 +58,14 @@ export const MobileESSAssets = {
     MobileESSRequest: MobileESSRequest,
     MobileESSSideBar: MobileESSSideBar
 }
+
+
+import EnstackLogo from "./enstack/logo.png"
+import Enstack1 from "./enstack/enstack1.png"
+import Enstack2 from "./enstack/enstack2.png"
+
+export const EnstackAssets = {
+    EnstackLogo: EnstackLogo,
+    Enstack1: Enstack1,
+    Enstack2: Enstack2
+}

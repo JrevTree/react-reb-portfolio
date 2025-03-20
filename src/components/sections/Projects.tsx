@@ -1,4 +1,4 @@
-import { Images, FundlineAssets, MobileESSAssets } from "../../assets/Assets";
+import { Images, FundlineAssets, MobileESSAssets, EnstackAssets } from "../../assets/Assets";
 import React from "react";
 import Slider from "react-slick";
 
@@ -20,7 +20,21 @@ const listProjects: ProjectProps[] = [
     {
         title: "ENSTACK",
         techStack: ["IOS SWIFT", "FIREBASE"],
-        description: "Loaning mobile application for Fundline Corporation."
+        description: "Loaning mobile application for Fundline Corporation.",
+        listImages : [
+            {
+                type: "image",
+                src: EnstackAssets.EnstackLogo
+            },
+            {
+                type: "image",
+                src: EnstackAssets.Enstack1
+            },
+            {
+                type: "image",
+                src: EnstackAssets.Enstack2
+            }
+        ]
     },
     {
         title: "FUNDLINE",
