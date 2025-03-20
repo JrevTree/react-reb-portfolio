@@ -1,4 +1,4 @@
-import { Images, FundlineAssets, MobileESSAssets, EnstackAssets } from "../../assets/Assets";
+import { Images, FundlineAssets, MobileESSAssets, EnstackAssets, KonsultaMDAssets } from "../../assets/Assets";
 import React from "react";
 import Slider from "react-slick";
 
@@ -21,7 +21,7 @@ const listProjects: ProjectProps[] = [
         title: "ENSTACK",
         techStack: ["IOS SWIFT", "FIREBASE"],
         description: "Loaning mobile application for Fundline Corporation.",
-        listImages : [
+        listImages: [
             {
                 type: "image",
                 src: EnstackAssets.EnstackLogo
@@ -33,6 +33,25 @@ const listProjects: ProjectProps[] = [
             {
                 type: "image",
                 src: EnstackAssets.Enstack2
+            }
+        ]
+    },
+    {
+        title: "KONSULTA MD",
+        techStack: ["IOS SWIFT", "FIREBASE"],
+        description: "Loaning mobile application for Fundline Corporation.",
+        listImages: [
+            {
+                type: "image",
+                src: KonsultaMDAssets.KonsultaMDLogo
+            },
+            {
+                type: "image",
+                src: KonsultaMDAssets.KonsultaMD1
+            },
+            {
+                type: "image",
+                src: KonsultaMDAssets.KonsultaMD2
             }
         ]
     },
@@ -77,11 +96,6 @@ const listProjects: ProjectProps[] = [
                 src: MobileESSAssets.MobileESSFilter
             }
         ]
-    },
-    {
-        title: "KONSULTA MD",
-        techStack: ["IOS SWIFT", "FIREBASE"],
-        description: "Loaning mobile application for Fundline Corporation."
     },
     {
         title: "GLOBE ONE",

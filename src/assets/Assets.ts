@@ -69,3 +69,14 @@ export const EnstackAssets = {
     Enstack1: Enstack1,
     Enstack2: Enstack2
 }
+
+
+import KonsultaMDLogo from "./konsulta-md-media/logo.png"
+import KonsultaMD1 from "./konsulta-md-media/konsultamd1.png"
+import KonsultaMD2 from "./konsulta-md-media/konsultamd2.png"
+
+export const KonsultaMDAssets = {
+    KonsultaMDLogo: KonsultaMDLogo,
+    KonsultaMD1: KonsultaMD1,
+    KonsultaMD2: KonsultaMD2,
+}
