@@ -1,4 +1,4 @@
-import { Images, FundlineAssets, MobileESSAssets, EnstackAssets, KonsultaMDAssets, GlobeOneAssets } from "../../assets/Assets";
+import { Images, FundlineAssets, MobileESSAssets, EnstackAssets, KonsultaMDAssets, GlobeOneAssets, FanhubAssets } from "../../assets/Assets";
 import React from "react";
 import Slider from "react-slick";
 
@@ -116,7 +116,25 @@ const listProjects: ProjectProps[] = [
     {
         title: "FANHUB",
         techStack: ["FLUTTER", "FIREBASE", "REACT JS"],
-        description: "Ultimate fan destination."
+        description: "Ultimate fan destination.",
+        listImages: [
+            {
+                type: "image",
+                src: FanhubAssets.Fanhub1
+            },
+            {
+                type: "image",
+                src: FanhubAssets.Fanhub3
+            },
+            {
+                type: "image",
+                src: FanhubAssets.Fanhub4
+            },
+            {
+                type: "image",
+                src: FanhubAssets.Fanhub5
+            }
+        ]
     }
 ]
 

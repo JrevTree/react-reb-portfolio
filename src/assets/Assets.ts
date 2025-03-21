@@ -88,3 +88,17 @@ export const GlobeOneAssets = {
     GlobeOneLogo: GlobeOneLogo,
     GlobeOne1: GlobeOne1
 }
+
+import Fanhub1 from "./fanhub/fanhub1.png";
+import Fanhub2 from "./fanhub/fanhub2.png";
+import Fanhub3 from "./fanhub/fanhub3.png";
+import Fanhub4 from "./fanhub/fanhub4.png";
+import Fanhub5 from "./fanhub/fanhub5.png";
+
+export const FanhubAssets = {
+    Fanhub1: Fanhub1,
+    Fanhub2: Fanhub2,
+    Fanhub3: Fanhub3,
+    Fanhub4: Fanhub4,
+    Fanhub5: Fanhub5
+}
