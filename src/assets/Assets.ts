@@ -80,3 +80,11 @@ export const KonsultaMDAssets = {
     KonsultaMD1: KonsultaMD1,
     KonsultaMD2: KonsultaMD2,
 }
+
+import GlobeOneLogo from "./globe_one/logo.png";
+import GlobeOne1 from "./globe_one/globe1.png";
+
+export const GlobeOneAssets = {
+    GlobeOneLogo: GlobeOneLogo,
+    GlobeOne1: GlobeOne1
+}

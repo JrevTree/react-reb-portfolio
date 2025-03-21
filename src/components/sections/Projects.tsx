@@ -1,4 +1,4 @@
-import { Images, FundlineAssets, MobileESSAssets, EnstackAssets, KonsultaMDAssets } from "../../assets/Assets";
+import { Images, FundlineAssets, MobileESSAssets, EnstackAssets, KonsultaMDAssets, GlobeOneAssets } from "../../assets/Assets";
 import React from "react";
 import Slider from "react-slick";
 
@@ -56,6 +56,22 @@ const listProjects: ProjectProps[] = [
         ]
     },
     {
+        title: "GLOBE ONE",
+        techStack: ["IOS SWIFT", "FIREBASE"],
+        description: "GlobeOne is Globe Telecom's digital companion app that allows customers to manage their Globe and TM accounts, including prepaid, postpaid, and broadband, in one place.",
+        listImages: [
+            {
+                type: "image",
+                src: GlobeOneAssets.GlobeOneLogo
+            },
+            {
+                type: "image",
+                src: GlobeOneAssets.GlobeOne1
+            }
+        
+        ]
+    },
+    {
         title: "FUNDLINE",
         techStack: ["FLUTTER", "FIREBASE", "ASP.NET"],
         description: "Loaning mobile application for Fundline Corporation.",
@@ -101,13 +117,7 @@ const listProjects: ProjectProps[] = [
         title: "FANHUB",
         techStack: ["FLUTTER", "FIREBASE", "REACT JS"],
         description: "Ultimate fan destination."
-    },
-    {
-        title: "GLOBE ONE",
-        techStack: ["IOS SWIFT", "FIREBASE"],
-        description: "GlobeOne is Globe Telecom's digital companion app that allows customers to manage their Globe and TM accounts, including prepaid, postpaid, and broadband, in one place."
     }
-
 ]
 
 const settings = {
