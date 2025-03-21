@@ -19,7 +19,7 @@ interface ProjectProps {
 const listProjects: ProjectProps[] = [
     {
         title: "ENSTACK",
-        techStack: ["IOS SWIFT", "FIREBASE"],
+        techStack: ["ANGULAR", "REACT", "FLUTTER"],
         description: "Loaning mobile application for Fundline Corporation.",
         listImages: [
             {
