@@ -34,7 +34,7 @@ const HackathonCard: React.FC<HackathonProps> = (props) => {
     const { title, place, description, techStack = [] } = props;
 
     return <>
-        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[390px]">
+        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[360px]">
             <div className="items-start flex flex-col">
                 <div className="text-[16px] font-semibold">{title}</div>
                 <div className="flex flex-row items-center">
@@ -42,7 +42,7 @@ const HackathonCard: React.FC<HackathonProps> = (props) => {
                     {/* {place == "CHAMPION" && <img src={Images.Confetti} className="h-7" />} */}
                 </div>
             </div>
-            <img src={Images.Spongebob2} alt={title} className="h-50 mb-2 self-center w-full" />
+            <img src={Images.Hackathon1} alt={title} className="h-32 mb-2 self-center" />
             {techStack.length != 0 && <div className="text-[12px] flex flex-col items-start">
                 <div className="text-blue-500 font-bold">Tech Stack</div>
                 <div className="flex flex-wrap">

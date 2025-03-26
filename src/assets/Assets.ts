@@ -15,6 +15,7 @@ import MsSql from "./images-tech/mssql.png"
 import PostgreSql from "./images-tech/postgresql.png"
 import CouchDb from "./images-tech/couchdb.png"
 import Groot from "./general/groot.png"
+import Hackathon1 from "./general/hackathon_img.png"
 
 export const Images = {
     Angular: AngularIMG,
@@ -33,7 +34,8 @@ export const Images = {
     MsSql: MsSql,
     PostgreSql: PostgreSql,
     CouchDb: CouchDb,
-    Groot: Groot
+    Groot: Groot,
+    Hackathon1: Hackathon1
 };
 
 import FundlineLogin from "./fundline-media/login.png"

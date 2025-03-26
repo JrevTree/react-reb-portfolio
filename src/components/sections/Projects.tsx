@@ -68,7 +68,7 @@ const listProjects: ProjectProps[] = [
                 type: "image",
                 src: GlobeOneAssets.GlobeOne1
             }
-        
+
         ]
     },
     {
@@ -161,7 +161,17 @@ const ProjectCard: React.FC<ProjectProps> = ({
     return <>
         <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[590px]">
             <div className="items-start flex flex-col">
-                <div className="text-[18px] font-semibold">{title}</div>
+                <div className="flex flex-row items-left">
+                    <div className="basis-[15%]">
+                        <img src={Images.AmazonLambda} className="h-12 " />
+                    </div>
+                    <div className="flex flex-col items-start basis-[85%]">
+                        <div className="text-[18px] font-semibold">{title}</div>
+                        <div className="text-[12px] text-left line-clamp-2 text-ellipsis overflow-hidden">{
+                            description != null ? description : "DESCRIPTION"
+                        }</div>
+                    </div>
+                </div>  
                 <div className="flex flex-row items-center">
                     <div className="text-[16px] font-semibold text-yellow-800">{place}</div>
                     {/* {place == "CHAMPION" && <img src={Images.Confetti} className="h-7" />} */}
@@ -204,9 +214,7 @@ const ProjectCard: React.FC<ProjectProps> = ({
                     <div className="font-bold text-[14px]">{techStack.join(", ")}</div>
                 </div>
             </div>}
-            <div className="text-left text-[12px]">{
-                description != null ? description : "JUST HACKATHON WE JOINED"
-            }</div>
+
         </div>
     </>
 }
