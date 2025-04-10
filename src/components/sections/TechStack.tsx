@@ -48,10 +48,10 @@ const TechStack: React.FC = () => {
         <div className="flex flex-col items-start ">
             <div className="font-bold text-[24px]">TECH STACK</div>
 
-            <div className="mt-2 flex flex-col space-y-4">
+            <div className="mt-2 flex flex-row justify-between w-full">
                 <div className="flex flex-col items-start w-full ">
                     <div className="font-bold text-[12px]">FRONT END</div>
-                    <div className="flex flex-wrap gap-4 mt-2">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
                         {listFrontEnd.map((tech, index) => (
                             <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
                         ))}
@@ -59,18 +59,18 @@ const TechStack: React.FC = () => {
                 </div>
                 <div className="flex flex-col items-start w-full">
                     <div className="font-bold text-[12px]">CLOUD & BACKEND TECHNOLOGIES</div>
-                    <div className="flex flex-wrap gap-4 mt-2">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
                         {listBackEnd.map((tech, index) => (
                             <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
                         ))}
-                                               {listCloud.map((tech, index) => (
+                        {listCloud.map((tech, index) => (
                             <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
                         ))}
                     </div>
                 </div>
                 <div className="flex flex-col items-start w-full">
                     <div className="font-bold text-[12px]">DATABASE</div>
-                    <div className="flex flex-wrap gap-4 mt-2">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
                         {listDatabase.map((tech, index) => (
                             <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
                         ))}
