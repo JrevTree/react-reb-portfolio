@@ -20,7 +20,7 @@ const listProjects: ProjectProps[] = [
     {
         title: "ENSTACK",
         techStack: ["ANGULAR", "REACT", "FLUTTER"],
-        description: "Loaning mobile application for Fundline Corporation.",
+        description: "Enstack is an all-in-one digital business platform that helps SMEs manage orders, payments, inventory, and logistics.",
         listImages: [
             {
                 type: "image",
@@ -39,7 +39,7 @@ const listProjects: ProjectProps[] = [
     {
         title: "KONSULTA MD",
         techStack: ["IOS SWIFT", "FIREBASE"],
-        description: "Loaning mobile application for Fundline Corporation.",
+        description: "KonsultaMD is a telehealth platform that provides 24/7 access to licensed doctors via chat, voice, or video call.",
         listImages: [
             {
                 type: "image",
@@ -162,16 +162,13 @@ const ProjectCard: React.FC<ProjectProps> = ({
         <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[590px]">
             <div className="items-start flex flex-col">
                 <div className="flex flex-row items-left">
-                    <div className="basis-[15%]">
-                        <img src={Images.AmazonLambda} className="h-12 " />
-                    </div>
                     <div className="flex flex-col items-start basis-[85%]">
                         <div className="text-[18px] font-semibold">{title}</div>
-                        <div className="text-[12px] text-left line-clamp-2 text-ellipsis overflow-hidden">{
+                        <div className="text-[12px] text-left line-clamp-2 text-ellipsis overflow-hidden ">{
                             description != null ? description : "DESCRIPTION"
                         }</div>
                     </div>
-                </div>  
+                </div>
                 <div className="flex flex-row items-center">
                     <div className="text-[16px] font-semibold text-yellow-800">{place}</div>
                     {/* {place == "CHAMPION" && <img src={Images.Confetti} className="h-7" />} */}
