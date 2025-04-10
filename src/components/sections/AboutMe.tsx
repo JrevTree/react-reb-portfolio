@@ -3,7 +3,7 @@ import { Images } from "../../assets/Assets";
 const AboutMe: React.FC = () => {
     return <>
         <div className="flex flex-col items-start rounded-lg shadow-md border-gray-300 bg-white p-8">
-            {/* <div className="font-bold">ABOUT ME</div> */}
+            {/* <div className="font-bold text-left text-[24px]">ABOUT ME</div> */}
             <div className="flex flex-row items-center">
                 <div className="w-1/2 flex flex-col items-start pl-[24px] space-y-2">
                     <div className="font-bold text-[28px]">
