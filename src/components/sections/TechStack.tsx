@@ -48,7 +48,7 @@ const TechStack: React.FC = () => {
         <div className="flex flex-col items-start ">
             <div className="font-bold text-[24px]">TECH STACK</div>
 
-            <div className="mt-2 flex flex-row">
+            <div className="mt-2 flex flex-col space-y-4">
                 <div className="flex flex-col items-start w-full ">
                     <div className="font-bold text-[12px]">FRONT END</div>
                     <div className="flex flex-wrap gap-4 mt-2">
@@ -58,17 +58,12 @@ const TechStack: React.FC = () => {
                     </div>
                 </div>
                 <div className="flex flex-col items-start w-full">
-                    <div className="font-bold text-[12px]">BACK END</div>
+                    <div className="font-bold text-[12px]">CLOUD & BACKEND TECHNOLOGIES</div>
                     <div className="flex flex-wrap gap-4 mt-2">
                         {listBackEnd.map((tech, index) => (
                             <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
                         ))}
-                    </div>
-                </div>
-                <div className="flex flex-col items-start w-full ">
-                    <div className="font-bold text-[12px]">CLOUD & BACKEND TECHNOLOGIES</div>
-                    <div className="flex flex-wrap gap-4 mt-2">
-                        {listCloud.map((tech, index) => (
+                                               {listCloud.map((tech, index) => (
                             <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
                         ))}
                     </div>
