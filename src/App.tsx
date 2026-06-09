@@ -1,11 +1,11 @@
 import './App.css'
-import MainPage from './components/Main'
+import MainVA from './components/MainVA'
 
 function App() {
 
   return (
     <div >
-      <MainPage/>
+      <MainVA/>
     </div>
   )
 }
