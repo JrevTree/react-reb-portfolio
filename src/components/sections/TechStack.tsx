@@ -1,84 +1,68 @@
 
-
 import { Images } from "../../assets/Assets";
-
 
 interface TechCardProps {
     title: string;
-    imageUri: string
+    imageUri: string;
 }
 
-
 const listFrontEnd: TechCardProps[] = [
-    { title: 'REACT JS', imageUri: Images.React },
-    { title: 'ANGULAR', imageUri: Images.Angular },
-    { title: 'FLUTTER', imageUri: Images.Flutter },
-    { title: 'IOS SWIFT', imageUri: Images.IosSwift },
-    // { title: 'UiPATH', imageUri: Images.UiPath },
+    { title: 'React JS', imageUri: Images.React },
+    { title: 'Angular', imageUri: Images.Angular },
+    { title: 'Flutter', imageUri: Images.Flutter },
+    { title: 'iOS Swift', imageUri: Images.IosSwift },
 ]
 
 const listBackEnd: TechCardProps[] = [
-    { title: 'FLASK', imageUri: Images.Flask },
+    { title: 'Flask', imageUri: Images.Flask },
     { title: 'ASP.NET', imageUri: Images.AspNet },
-    { title: 'DJANGO', imageUri: Images.Django },
-]
-
-const listCloud: TechCardProps[] = [
-    { title: 'AMAZON SQS', imageUri: Images.AmazonSQS },
-    { title: 'AMAZON LAMBDA', imageUri: Images.AmazonLambda },
+    { title: 'Django', imageUri: Images.Django },
+    { title: 'Amazon SQS', imageUri: Images.AmazonSQS },
+    { title: 'Amazon Lambda', imageUri: Images.AmazonLambda },
 ]
 
 const listDatabase: TechCardProps[] = [
-    { title: 'POSTGRE SQL', imageUri: Images.PostgreSql },
-    { title: 'COUCH DB', imageUri: Images.CouchDb },
-    { title: 'MYSQL', imageUri: Images.MsSql },
+    { title: 'PostgreSQL', imageUri: Images.PostgreSql },
+    { title: 'CouchDB', imageUri: Images.CouchDb },
+    { title: 'MySQL', imageUri: Images.MsSql },
 ]
 
-const TechCard: React.FC<TechCardProps> = ({ title, imageUri }) => {
-    return <>
-        <div className="flex flex-col items-center p-4 border rounded-lg shadow-md border-gray-300 w-[120px] h-[120px] bg-white">
-            <img src={imageUri} alt={title} className="w-12 h-12 object-contain mb-2" />
-            <div className="text-[12px] font-semibold">{title}</div>
-        </div>
-    </>
+const TechPill: React.FC<TechCardProps> = ({ title, imageUri }) => (
+    <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-gray-200 shadow-sm hover:shadow-md hover:border-gray-300 transition-all duration-200 w-fit">
+        <img src={imageUri} alt={title} className="w-4 h-4 object-contain shrink-0" />
+        <span className="text-[11px] font-semibold text-gray-700 whitespace-nowrap">{title}</span>
+    </div>
+);
+
+interface CategoryGroupProps {
+    label: string;
+    items: TechCardProps[];
+    accent: string;
 }
 
-const TechStack: React.FC = () => {
-    return <>
-        <div className="flex flex-col items-start ">
-            <div className="font-bold text-[24px]">TECH STACK</div>
+const CategoryGroup: React.FC<CategoryGroupProps> = ({ label, items }) => (
+    <div className="flex flex-row items-center gap-4">
+        <span className="text-[10px] font-bold tracking-widest uppercase text-black w-[90px] shrink-0 text-right">{label}</span>
+        <div className="w-px self-stretch bg-gray-300 shrink-0" />
+        <div className="flex flex-wrap gap-2">
+            {items.map((tech, i) => (
+                <TechPill key={i} title={tech.title} imageUri={tech.imageUri} />
+            ))}
+        </div>
+    </div>
+);
 
-            <div className="mt-2 flex flex-row justify-between w-full">
-                <div className="flex flex-col items-start w-full ">
-                    <div className="font-bold text-[12px]">FRONT END</div>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
-                        {listFrontEnd.map((tech, index) => (
-                            <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
-                        ))}
-                    </div>
-                </div>
-                <div className="flex flex-col items-start w-full">
-                    <div className="font-bold text-[12px]">CLOUD & BACKEND TECHNOLOGIES</div>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
-                        {listBackEnd.map((tech, index) => (
-                            <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
-                        ))}
-                        {listCloud.map((tech, index) => (
-                            <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
-                        ))}
-                    </div>
-                </div>
-                <div className="flex flex-col items-start w-full">
-                    <div className="font-bold text-[12px]">DATABASE</div>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
-                        {listDatabase.map((tech, index) => (
-                            <TechCard key={index} title={tech.title} imageUri={tech.imageUri} />
-                        ))}
-                    </div>
-                </div>
+const TechStack: React.FC = () => {
+    return (
+        <div className="flex flex-col items-start gap-4">
+            <div className="font-bold text-[24px]">TECH STACK</div>
+            <div className="flex flex-col gap-5 w-full">
+                <CategoryGroup label="Front End" items={listFrontEnd} accent="" />
+                <CategoryGroup label="Cloud & Backend" items={listBackEnd} accent="" />
+                <CategoryGroup label="Database" items={listDatabase} accent="" />
             </div>
         </div>
-    </>
+    );
 }
 
 export default TechStack;
