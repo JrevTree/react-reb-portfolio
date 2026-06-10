@@ -1,4 +1,3 @@
-import { Images } from "../../assets/Assets";
 
 interface HackathonProps {
     title?: string;
@@ -34,22 +33,16 @@ const HackathonCard: React.FC<HackathonProps> = (props) => {
     const { title, place, description, techStack = [] } = props;
 
     return <>
-        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[360px]">
+        <div className="flex flex-col px-4 py-4 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-1 h-[110px] overflow-hidden">
             <div className="items-start flex flex-col">
-                <div className="text-[16px] font-semibold">{title}</div>
-                <div className="flex flex-row items-center">
-                    <div className="text-[16px] font-semibold text-yellow-800">{place}</div>
-                    {/* {place == "CHAMPION" && <img src={Images.Confetti} className="h-7" />} */}
-                </div>
+                <div className="text-[13px] font-semibold truncate w-full">{title}</div>
+                <div className="text-[13px] font-semibold text-yellow-800">{place}</div>
             </div>
-            <img src={Images.Hackathon1} alt={title} className="h-32 mb-2 self-center" />
-            {techStack.length != 0 && <div className="text-[12px] flex flex-col items-start">
+            {techStack.length != 0 && <div className="text-[11px] flex flex-col items-start">
                 <div className="text-blue-500 font-bold">Tech Stack</div>
-                <div className="flex flex-wrap">
-                    <div className="font-bold">{techStack.join(", ")}</div>
-                </div>
+                <div className="font-bold truncate">{techStack.join(", ")}</div>
             </div>}
-            <div className="text-left text-[12px] line-clamp-3 overflow-hidden text-ellipsis">{
+            <div className="text-left text-[11px] line-clamp-2 text-ellipsis text-gray-600 w-full">{
                 description != null ? description : "JUST HACKATHON WE JOINED"
             }</div>
         </div>
