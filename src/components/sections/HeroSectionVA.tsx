@@ -1,3 +1,4 @@
+import React from "react";
 import { Images } from "../../assets/Assets";
 
 const HeroSectionVA: React.FC = () => {

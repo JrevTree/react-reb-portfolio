@@ -1,3 +1,4 @@
+import React from "react";
 import HeroSectionVA from "./sections/HeroSectionVA";
 import TechStack from "./sections/TechStack";
 import Hackathons from "./sections/Hackathons";
