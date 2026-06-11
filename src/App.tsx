@@ -1,5 +1,5 @@
 import './App.css'
-import MainVA from './components/MainVA'
+import MainVA from './components/MainVA.tsx'
 
 function App() {
 
