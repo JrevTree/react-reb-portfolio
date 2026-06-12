@@ -3,7 +3,7 @@ import { Images } from "../../assets/Assets";
 
 const HeroSectionVA: React.FC = () => {
 return (
-        <div className="relative flex flex-row items-center gap-8 bg-white text-black rounded-xl px-12 py-16 min-h-[420px] shadow-md">
+        <div className="relative flex flex-row items-center gap-8 bg-white text-black rounded-xl px-12 py-10 min-h-[300px] shadow-md">
             {/* Left: text */}
             <div className="flex flex-col space-y-4 max-w-xl">
                 <div className="font-bold text-[22px] tracking-wide">JOHN REV PUNO</div>

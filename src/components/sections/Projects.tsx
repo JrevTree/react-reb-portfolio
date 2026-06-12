@@ -220,7 +220,10 @@ const ProjectCard: React.FC<ProjectProps> = ({
 const Projects: React.FC = () => {
     return <>
         <div className="flex flex-col space-y-2">
-            <div className="font-bold text-left text-[24px]">PROJECTS</div>
+            <div className="flex items-center gap-3">
+                <div className="w-1 h-7 bg-orange-400 rounded-full" />
+                <div className="font-bold text-[24px]">PROJECTS</div>
+            </div>
             <div className="font-bold text-yellow-800 "></div>
             <div className="grid grid-cols-2 gap-4 items-start">
                 {listProjects.map((item, index) => (

@@ -187,7 +187,10 @@ const ProjectsVA: React.FC = () => {
 
     return (
         <div className="flex flex-col space-y-2">
-            <div className="font-bold text-left text-[24px]">N8N AUTOMATION PROJECTS</div>
+            <div className="flex items-center gap-3">
+                <div className="w-1 h-7 bg-orange-400 rounded-full" />
+                <div className="font-bold text-[24px]">N8N AUTOMATION PROJECTS</div>
+            </div>
             <div className="grid grid-cols-2 gap-4">
                 {listVAProjects.map((item, index) => (
                     <div

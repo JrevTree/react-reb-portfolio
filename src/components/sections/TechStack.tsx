@@ -55,7 +55,10 @@ const CategoryGroup: React.FC<CategoryGroupProps> = ({ label, items }) => (
 const TechStack: React.FC = () => {
     return (
         <div className="flex flex-col items-start gap-4">
-            <div className="font-bold text-[24px]">TECH STACK</div>
+            <div className="flex items-center gap-3">
+                <div className="w-1 h-7 bg-orange-400 rounded-full" />
+                <div className="font-bold text-[24px]">TECH STACK</div>
+            </div>
             <div className="flex flex-col gap-5 w-full">
                 <CategoryGroup label="Front End" items={listFrontEnd} accent="" />
                 <CategoryGroup label="Cloud & Backend" items={listBackEnd} accent="" />
