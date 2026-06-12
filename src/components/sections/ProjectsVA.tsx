@@ -10,6 +10,8 @@ interface FlowStep {
 interface VAProjectProps {
     title: string;
     description?: string;
+    problemContext?: string;
+    whatILearned?: string;
     techStack?: string[];
     createdDate?: string;
     images?: string[];
@@ -19,58 +21,66 @@ interface VAProjectProps {
 const listVAProjects: VAProjectProps[] = [
     {
         title: "FB Post Automation",
-        description: "Automates Facebook post scheduling and publishing using n8n workflows.",
+        description: "Saves 2–3 hours/week by auto-publishing Facebook posts from a Google Sheet — no manual posting needed.",
+        problemContext: "Built for a small business owner who was manually scheduling every post by hand.",
+        whatILearned: "Handling Facebook API rate limits and structuring Google Sheets as a lightweight CMS.",
         techStack: ["n8n", "Facebook API"],
         createdDate: "April 19",
         images: [VaN8nAssets.FbAutomation],
         flow: [
-            { step: 1, label: "Schedule Trigger", detail: "Fires at a set time or interval to kick off the workflow." },
-            { step: 2, label: "Fetch Post Data", detail: "Reads post content and media from a Google Sheet or data source." },
-            { step: 3, label: "AI Content Polish", detail: "OpenAI refines the caption for tone and engagement." },
-            { step: 4, label: "Publish via Facebook API", detail: "Sends the finalized post to the target Facebook page." },
-            { step: 5, label: "Update Sheet", detail: "Marks the row as published and logs the timestamp." },
+            { step: 1, label: "Schedule Trigger", detail: "Runs automatically at a scheduled time — no manual trigger needed." },
+            { step: 2, label: "Fetch Post Data", detail: "Pulls the next scheduled post and image from a Google Sheet." },
+            { step: 3, label: "AI Content Polish", detail: "OpenAI rewrites the caption to improve tone and reach." },
+            { step: 4, label: "Publish via Facebook API", detail: "Posts directly to the Facebook page via the Graph API." },
+            { step: 5, label: "Update Sheet", detail: "Marks the post as done so it won't publish again." },
         ]
     },
     {
         title: "Email Automation",
-        description: "Automated email workflows for sending, filtering, and responding to emails.",
+        description: "Filters and auto-responds to incoming emails based on rules — cuts inbox management time significantly.",
+        problemContext: "Built to handle repetitive inbox tasks that were eating up hours each week.",
+        whatILearned: "Structuring email classification logic and handling edge cases in automated reply flows.",
         techStack: ["n8n", "Gmail / SMTP"],
         createdDate: "May 20",
         images: [VaN8nAssets.EmailAutomation],
         flow: [
-            { step: 1, label: "Gmail Trigger", detail: "Listens for new incoming emails matching a label or filter." },
-            { step: 2, label: "Parse & Classify", detail: "Extracts sender, subject, and body; categorizes the intent." },
-            { step: 3, label: "Condition Router", detail: "Routes to the correct branch based on email type." },
-            { step: 4, label: "Draft Reply", detail: "Generates a contextual reply using an AI prompt or template." },
-            { step: 5, label: "Send & Archive", detail: "Sends the reply via SMTP and archives the original thread." },
+            { step: 1, label: "Gmail Trigger", detail: "Watches for new emails matching a specific label or filter — triggers automatically." },
+            { step: 2, label: "Parse & Classify", detail: "Pulls out sender, subject, and body; identifies what the email is asking for." },
+            { step: 3, label: "Condition Router", detail: "Sends the email to the right branch based on its category." },
+            { step: 4, label: "Draft Reply", detail: "Writes a tailored reply using an AI prompt or pre-set template." },
+            { step: 5, label: "Send & Archive", detail: "Sends the reply via SMTP and archives the thread automatically." },
         ]
     },
     {
         title: "Google Maps Business Lead Generator",
-        description: "Scrapes and compiles business leads from Google Maps using automated n8n workflows.",
+        description: "Pulls and organizes local business leads from Google Maps automatically — no copy-pasting required.",
+        problemContext: "Built to replace manual copy-pasting of business info from Google Maps.",
+        whatILearned: "Working with Google Places API pagination and building deduplication logic without a database.",
         techStack: ["n8n", "Google Maps API"],
         createdDate: "June 6",
         images: [VaN8nAssets.LeadsMapGenerator],
         flow: [
-            { step: 1, label: "Input Keywords", detail: "Accepts a business category and target location as parameters." },
-            { step: 2, label: "Google Maps API Call", detail: "Queries the Places API to retrieve matching business listings." },
-            { step: 3, label: "Extract Lead Data", detail: "Pulls name, address, phone, website, and rating from each result." },
-            { step: 4, label: "Deduplicate", detail: "Filters out already-captured leads using a reference sheet." },
-            { step: 5, label: "Save to Sheet", detail: "Appends new leads to a Google Sheet for outreach." },
+            { step: 1, label: "Input Keywords", detail: "Takes a business category and location — the only inputs needed to run." },
+            { step: 2, label: "Google Maps API Call", detail: "Hits the Google Places API to fetch matching local business listings." },
+            { step: 3, label: "Extract Lead Data", detail: "Grabs name, address, phone, website, and rating from each result." },
+            { step: 4, label: "Deduplicate", detail: "Skips leads already captured to keep the sheet clean." },
+            { step: 5, label: "Save to Sheet", detail: "Adds new leads straight to a Google Sheet, ready for outreach." },
         ]
     },
     {
         title: "TrendWear PH — AI Customer Support Agent",
-        description: "AI-powered customer support agent for TrendWear PH, handling inquiries and responses automatically.",
+        description: "Handles customer inquiries 24/7 for a local fashion brand using an AI agent — zero manual replies needed.",
+        problemContext: "Built for a local fashion brand that couldn't afford 24/7 customer support staff.",
+        whatILearned: "Building an AI agent with structured context injection and keeping responses on-brand without over-prompting.",
         techStack: ["n8n", "OpenAI", "AI Agent"],
         createdDate: "June 7",
         images: [VaN8nAssets.AiSupportAgent],
         flow: [
-            { step: 1, label: "Message Received", detail: "Webhook captures incoming customer message from chat or form." },
-            { step: 2, label: "Intent Detection", detail: "AI Agent classifies the inquiry (order, return, product, etc.)." },
-            { step: 3, label: "Knowledge Lookup", detail: "Searches the store's FAQ and product catalog for context." },
-            { step: 4, label: "Generate Response", detail: "OpenAI composes a helpful, on-brand reply." },
-            { step: 5, label: "Send & Log", detail: "Delivers the reply to the customer and logs the conversation." },
+            { step: 1, label: "Message Received", detail: "Webhook catches every incoming customer message from chat or form." },
+            { step: 2, label: "Intent Detection", detail: "AI Agent figures out what the customer is asking — order, return, product, etc." },
+            { step: 3, label: "Knowledge Lookup", detail: "Searches the store's FAQ and catalog for relevant context." },
+            { step: 4, label: "Generate Response", detail: "OpenAI writes a helpful, on-brand reply based on that context." },
+            { step: 5, label: "Send & Log", detail: "Sends the reply instantly and saves the conversation to a log." },
         ]
     },
 ]
@@ -102,7 +112,7 @@ const FlowSection: React.FC<{ flow: FlowStep[] }> = ({ flow }) => (
     </div>
 );
 
-const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, techStack = [], createdDate, images = [], flow = [], expanded, onToggle }) => {
+const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, problemContext, whatILearned, techStack = [], images = [], flow = [], expanded, onToggle }) => {
     const contentRef = useRef<HTMLDivElement>(null);
 
     return (
@@ -128,6 +138,11 @@ const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, techS
 
             {/* Description */}
             <div className="text-[13px] text-left text-gray-600">{description}</div>
+
+            {/* Problem context */}
+            {problemContext && (
+                <p className="text-[12px] text-left text-gray-400 italic">{problemContext}</p>
+            )}
 
             {/* Tech Stack pills */}
             {techStack.length > 0 && (
@@ -160,16 +175,26 @@ const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, techS
                     {images.length > 0 && (
                         <div className="w-full flex flex-col space-y-3 pt-3 border-t border-gray-100">
                             <div className="text-[13px] font-semibold text-gray-400 uppercase tracking-wide">Workflow Preview</div>
-                            <div className="grid grid-cols-2 gap-4">
+                            <div className="flex flex-col gap-4">
                                 {images.map((src, i) => (
                                     <img
                                         key={i}
                                         src={src}
                                         alt={`${title} preview ${i + 1}`}
-                                        className="w-full h-[420px] rounded-lg object-contain border border-gray-100"
+                                        className="w-full rounded-lg object-contain object-top border border-gray-100"
                                     />
                                 ))}
                             </div>
+                        </div>
+                    )}
+
+                    {/* What I learned */}
+                    {whatILearned && (
+                        <div className="pt-3 border-t border-gray-100">
+                            <p className="text-[12px] text-gray-500">
+                                <span className="font-semibold text-gray-600">What I learned: </span>
+                                {whatILearned}
+                            </p>
                         </div>
                     )}
                 </div>
