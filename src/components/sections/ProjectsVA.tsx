@@ -126,11 +126,6 @@ const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, techS
                 </div>
             </div>
 
-            {/* Date */}
-            {createdDate && ( 
-                <div className="text-[12px] text-gray-400">Created {createdDate}</div>
-            )}
-
             {/* Description */}
             <div className="text-[13px] text-left text-gray-600">{description}</div>
 

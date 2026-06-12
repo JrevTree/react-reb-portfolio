@@ -3,7 +3,7 @@ import { Images } from "../../assets/Assets";
 
 const HeroSectionVA: React.FC = () => {
 return (
-        <div className="relative flex flex-row items-center gap-8 bg-white text-black rounded-xl px-12 py-16 min-h-[420px]">
+        <div className="relative flex flex-row items-center gap-8 bg-white text-black rounded-xl px-12 py-16 min-h-[420px] shadow-md">
             {/* Left: text */}
             <div className="flex flex-col space-y-4 max-w-xl">
                 <div className="font-bold text-[22px] tracking-wide">JOHN REV PUNO</div>
@@ -17,8 +17,8 @@ return (
             </div>
 
             {/* Right: Groot image */}
-            <div className="flex items-center justify-center shrink-0 ml-auto">
-                <img src={Images.Groot} alt="Groot" className="h-[280px] object-contain" />
+            <div className="flex items-center justify-center shrink-0 ">
+                <img src={Images.Groot} alt="Groot" className="h-[280px] ml-[180px]" />
             </div>
 
         </div>
