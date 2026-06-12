@@ -10,6 +10,13 @@ const MainVA: React.FC = () => {
         <div className="space-y-8">
             <HeroSectionVA />
             <ProjectsVA />
+            <div className="flex items-center gap-4">
+                <div className="flex items-center gap-3">
+                    <div className="w-1 h-7 bg-orange-400 rounded-full" />
+                    <div className="font-bold text-[24px] whitespace-nowrap">SOFTWARE DEVELOPMENT</div>
+                </div>
+                <div className="flex-1 h-px bg-gray-300" />
+            </div>
             <TechStack />
             <Projects />
             <Hackathons />
