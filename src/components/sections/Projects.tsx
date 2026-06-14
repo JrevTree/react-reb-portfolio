@@ -30,9 +30,23 @@ const listProjects: ProjectProps[] = [
         ]
     },
     {
-        title: "MYFLO",
-        techStack: ["FLUTTER", "FIREBASE", "GOOGLE MAPS & API", ".NET"],
-        description: "A mobile app for managing and tracking employee activities.",
+        title: "KONSULTA MD",
+        techStack: ["IOS SWIFT", "FIREBASE"],
+        description: "KonsultaMD is a telehealth platform that provides 24/7 access to licensed doctors via chat, voice, or video call.",
+        listImages: [
+            {
+                type: "image",
+                src: KonsultaMDAssets.KonsultaMDLogo
+            },
+            {
+                type: "image",
+                src: KonsultaMDAssets.KonsultaMD1
+            },
+            {
+                type: "image",
+                src: KonsultaMDAssets.KonsultaMD2
+            }
+        ]
     },
     {
         title: "ENSTACK",
@@ -50,25 +64,6 @@ const listProjects: ProjectProps[] = [
             {
                 type: "image",
                 src: EnstackAssets.Enstack2
-            }
-        ]
-    },
-    {
-        title: "KONSULTA MD",
-        techStack: ["IOS SWIFT", "FIREBASE"],
-        description: "KonsultaMD is a telehealth platform that provides 24/7 access to licensed doctors via chat, voice, or video call.",
-        listImages: [
-            {
-                type: "image",
-                src: KonsultaMDAssets.KonsultaMDLogo
-            },
-            {
-                type: "image",
-                src: KonsultaMDAssets.KonsultaMD1
-            },
-            {
-                type: "image",
-                src: KonsultaMDAssets.KonsultaMD2
             }
         ]
     },
@@ -152,6 +147,11 @@ const listProjects: ProjectProps[] = [
                 src: FanhubAssets.Fanhub5
             }
         ]
+    },
+    {
+        title: "MYFLO",
+        techStack: ["FLUTTER", "FIREBASE", "GOOGLE MAPS & API", ".NET"],
+        description: "A mobile app for managing and tracking employee activities.",
     }
 ]
 
