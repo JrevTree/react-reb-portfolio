@@ -105,6 +105,20 @@ export const FanhubAssets = {
     Fanhub5: Fanhub5
 }
 
+import HomeCreditImg1 from "./home-credit/Screenshot_20260614_201438.png";
+import HomeCreditImg2 from "./home-credit/Screenshot_20260614_202256.png";
+import HomeCreditImg3 from "./home-credit/Screenshot_20260614_202338.png";
+import HomeCreditImg4 from "./home-credit/Screenshot_20260614_202413.png";
+import HomeCreditImg5 from "./home-credit/Screenshot_20260614_202446.png";
+
+export const HomeCreditAssets = {
+    HomeCreditImg1,
+    HomeCreditImg2,
+    HomeCreditImg3,
+    HomeCreditImg4,
+    HomeCreditImg5,
+}
+
 import VaN8nFbAutomation from "./va-n8n/fb_automation.png";
 import VaN8nEmailAutomation from "./va-n8n/email_automation.png";
 import VaN8nLeadsMapGenerator from "./va-n8n/leads_map_generator.png";

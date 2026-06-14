@@ -1,4 +1,4 @@
-import { Images, FundlineAssets, MobileESSAssets, EnstackAssets, KonsultaMDAssets, GlobeOneAssets, FanhubAssets } from "../../assets/Assets";
+import { Images, FundlineAssets, MobileESSAssets, EnstackAssets, KonsultaMDAssets, GlobeOneAssets, FanhubAssets, HomeCreditAssets } from "../../assets/Assets";
 import React from "react";
 import Slider from "react-slick";
 
@@ -19,7 +19,15 @@ interface ProjectProps {
 const listProjects: ProjectProps[] = [
      {
         title: "HOME CREDIT",
+        techStack: ["FLUTTER"],
         description: "A consumer finance platform offering installment payment and lending services.",
+        listImages: [
+            { type: "image", src: HomeCreditAssets.HomeCreditImg1 },
+            { type: "image", src: HomeCreditAssets.HomeCreditImg2 },
+            { type: "image", src: HomeCreditAssets.HomeCreditImg3 },
+            { type: "image", src: HomeCreditAssets.HomeCreditImg4 },
+            { type: "image", src: HomeCreditAssets.HomeCreditImg5 },
+        ]
     },
     {
         title: "MYFLO",
