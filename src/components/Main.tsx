@@ -2,6 +2,7 @@ import AboutMe from "./sections/AboutMe";
 import TechStack from "./sections/TechStack";
 import Hackathons from "./sections/Hackathons";
 import Projects from "./sections/Projects";
+import Contact from "./sections/Contact";
 
 const MainPage: React.FC = () => {
     return <>
@@ -11,6 +12,7 @@ const MainPage: React.FC = () => {
             <TechStack />
             <Projects />
             <Hackathons />
+            <Contact />
         </div>
     </>
 }

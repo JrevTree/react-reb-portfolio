@@ -4,11 +4,13 @@ import TechStack from "./sections/TechStack";
 import Hackathons from "./sections/Hackathons";
 import Projects from "./sections/Projects";
 import ProjectsVA from "./sections/ProjectsVA";
+import Contact from "./sections/Contact";
 
 const MainVA: React.FC = () => {
     return <>
         <div className="space-y-8">
             <HeroSectionVA />
+            <Contact />
             <ProjectsVA />
             <div className="flex items-center gap-4">
                 <div className="flex items-center gap-3">
