@@ -17,6 +17,15 @@ interface ProjectProps {
 }
 
 const listProjects: ProjectProps[] = [
+     {
+        title: "HOME CREDIT",
+        description: "A consumer finance platform offering installment payment and lending services.",
+    },
+    {
+        title: "MYFLO",
+        techStack: ["FLUTTER", "FIREBASE", "GOOGLE MAPS & API", ".NET"],
+        description: "A mobile app for managing and tracking employee activities.",
+    },
     {
         title: "ENSTACK",
         techStack: ["ANGULAR", "REACT", "FLUTTER"],
