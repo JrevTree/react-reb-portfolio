@@ -9,10 +9,10 @@ return (
                 <div className="font-bold text-[22px] tracking-wide">JOHN REV PUNO</div>
                 <div className="font-bold text-[18px]">Aspiring VA Automation Specialist</div>
                 <p className="text-[14px] leading-relaxed text-gray-700">
-                    I create automation workflows using <span className="text-orange-400 font-semibold">n8n</span>, Google Sheets, and AI tools to eliminate repetitive tasks and improve productivity. My portfolio showcases hands-on projects including lead management, data processing, CRM updates, and workflow automation.
+                    As a software developer transitioning into automation, I'm learning to build workflows using <span className="text-orange-400 font-semibold">n8n</span>, Google Sheets, and AI tools. My portfolio showcases practical projects focused on improving efficiency and reducing manual work.
                 </p>
                 <p className="text-[14px] leading-relaxed text-gray-700">
-                    Currently focused on building practical automation solutions and expanding my automation skills.
+                    I'm currently seeking opportunities to gain real-world exposure to automation and client-facing projects.
                 </p>
             </div>
 
