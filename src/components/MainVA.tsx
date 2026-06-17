@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import HeroSectionVA from "./sections/HeroSectionVA";
-import Contact from "./sections/Contact";
 import ProjectsVA from "./sections/ProjectsVA";
 import SoftwareDevModal from "./sections/SoftwareDevModal";
 
@@ -11,7 +10,6 @@ const MainVA: React.FC = () => {
         <>
             <div className="space-y-8">
                 <HeroSectionVA />
-                <Contact />
                 <ProjectsVA />
 
                 {/* Software Development entry point */}
