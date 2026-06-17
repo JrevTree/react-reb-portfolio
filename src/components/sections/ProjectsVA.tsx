@@ -1,4 +1,5 @@
-import React, { useState, useRef } from "react";
+import React from "react";
+
 import { VaN8nAssets } from "../../assets/Assets";
 
 interface FlowStep {
@@ -85,10 +86,7 @@ const listVAProjects: VAProjectProps[] = [
     },
 ]
 
-interface VAProjectCardProps extends VAProjectProps {
-    expanded: boolean;
-    onToggle: () => void;
-}
+type VAProjectCardProps = VAProjectProps;
 
 const FlowSection: React.FC<{ flow: FlowStep[] }> = ({ flow }) => (
     <div className="w-full flex flex-col space-y-3 pt-3 border-t border-gray-100">
@@ -101,7 +99,7 @@ const FlowSection: React.FC<{ flow: FlowStep[] }> = ({ flow }) => (
                             {s.step}
                         </div>
                         <div className="text-[12px] font-semibold text-gray-800 mt-1">{s.label}</div>
-                        <div className="text-[11px] text-gray-500 mt-0.5 leading-snug">{s.detail}</div>
+                        <div className="text-[11px] text-gray-500 mt-0.5 leading-snug hidden">{s.detail}</div>
                     </div>
                     {i < flow.length - 1 && (
                         <div className="text-orange-300 text-[18px] mt-2 px-1 shrink-0">→</div>
@@ -112,28 +110,13 @@ const FlowSection: React.FC<{ flow: FlowStep[] }> = ({ flow }) => (
     </div>
 );
 
-const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, problemContext, whatILearned, techStack = [], images = [], flow = [], expanded, onToggle }) => {
-    const contentRef = useRef<HTMLDivElement>(null);
-
+const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, problemContext, whatILearned, techStack = [], images = [], flow = [] }) => {
     return (
-        <div
-            onClick={onToggle}
-            className={`
-                flex flex-col px-8 py-6 border rounded-xl bg-white items-start space-y-3 cursor-pointer
-                transition-all duration-300 ease-in-out
-                hover:-translate-y-1 hover:shadow-lg
-                ${expanded ? "border-orange-400 shadow-orange-100 shadow-lg" : "border-gray-200 shadow-md"}
-            `}
-        >
+        <div className="flex flex-col px-8 py-6 border border-orange-400 rounded-xl bg-white items-start space-y-3 shadow-orange-100 shadow-lg">
             {/* Header */}
-            <div className="flex flex-row items-center justify-between w-full">
-                <div className="flex flex-row items-center space-x-2">
-                    <div className={`w-3 h-3 rounded-full transition-all duration-300 ${expanded ? "bg-orange-500 scale-125" : "bg-orange-400"}`}></div>
-                    <div className="text-[18px] font-semibold">{title}</div>
-                </div>
-                <div className={`text-gray-400 text-[14px] transition-transform duration-300 ${expanded ? "rotate-180" : "rotate-0"}`}>
-                    ▼
-                </div>
+            <div className="flex flex-row items-center space-x-2">
+                <div className="w-3 h-3 rounded-full bg-orange-500"></div>
+                <div className="text-[18px] font-semibold">{title}</div>
             </div>
 
             {/* Description */}
@@ -158,15 +141,8 @@ const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, probl
                 </div>
             )}
 
-            {/* Expandable content */}
-            <div
-                ref={contentRef}
-                style={{
-                    maxHeight: expanded ? contentRef.current?.scrollHeight + "px" : "0px",
-                    opacity: expanded ? 1 : 0,
-                }}
-                className="w-full overflow-hidden transition-all duration-500 ease-in-out"
-            >
+            {/* Content */}
+            <div className="w-full">
                 <div className="flex flex-col space-y-6">
                     {/* Flow steps */}
                     {flow.length > 0 && <FlowSection flow={flow} />}
@@ -204,12 +180,6 @@ const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, probl
 }
 
 const ProjectsVA: React.FC = () => {
-    const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
-
-    const handleToggle = (index: number) => {
-        setExpandedIndex(prev => prev === index ? null : index);
-    };
-
     return (
         <div className="flex flex-col space-y-2">
             <div className="flex items-center gap-3">
@@ -218,16 +188,7 @@ const ProjectsVA: React.FC = () => {
             </div>
             <div className="grid grid-cols-2 gap-4">
                 {listVAProjects.map((item, index) => (
-                    <div
-                        key={index}
-                        className={`transition-all duration-300 ${expandedIndex === index ? "col-span-2" : "col-span-1"}`}
-                    >
-                        <VAProjectCard
-                            {...item}
-                            expanded={expandedIndex === index}
-                            onToggle={() => handleToggle(index)}
-                        />
-                    </div>
+                    <VAProjectCard key={index} {...item} />
                 ))}
             </div>
         </div>
