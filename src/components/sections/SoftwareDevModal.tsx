@@ -22,7 +22,7 @@ const SoftwareDevModal: React.FC<SoftwareDevModalProps> = ({ isOpen, onClose }) 
             >
                 {/* Header */}
                 <div className="flex items-center justify-between">
-                    <div className="font-bold text-[32px] tracking-tight">SOFTWARE DEVELOPMENT</div>
+                    <div className="font-bold text-[32px] tracking-tight">SOFTWARE DEVELOPMENT EXPERIENCE</div>
                     <button
                         onClick={onClose}
                         style={{ backgroundColor: 'white' }}
