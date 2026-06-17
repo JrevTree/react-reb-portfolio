@@ -123,10 +123,12 @@ import VaN8nFbAutomation from "./va-n8n/fb_automation.png";
 import VaN8nEmailAutomation from "./va-n8n/email_automation.png";
 import VaN8nLeadsMapGenerator from "./va-n8n/leads_map_generator.png";
 import VaN8nAiSupportAgent from "./va-n8n/ai_support_agent.png";
+import VaN8nWebsiteSubmission from "./va-n8n/website_submission_automation.png";
 
 export const VaN8nAssets = {
     FbAutomation: VaN8nFbAutomation,
     EmailAutomation: VaN8nEmailAutomation,
     LeadsMapGenerator: VaN8nLeadsMapGenerator,
     AiSupportAgent: VaN8nAiSupportAgent,
+    WebsiteSubmission: VaN8nWebsiteSubmission,
 }

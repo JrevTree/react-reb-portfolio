@@ -69,6 +69,22 @@ const listVAProjects: VAProjectProps[] = [
         ]
     },
     {
+        title: "Website Submission Automation",
+        description: "Automatically captures form submissions and routes them through a full pipeline — no manual follow-up needed.",
+        problemContext: "Built to eliminate the manual work of logging leads and notifying the sales team after every form submission.",
+        whatILearned: "Connecting webhooks to CRM tools and chaining multi-step notifications across Slack, email, and Google Sheets.",
+        techStack: ["n8n", "HubSpot", "Slack", "Gmail", "Google Sheets"],
+        createdDate: "June 17",
+        images: [VaN8nAssets.WebsiteSubmission],
+        flow: [
+            { step: 1, label: "Form Webhook", detail: "Captures the form submission instantly via webhook — triggers the workflow automatically." },
+            { step: 2, label: "Save to HubSpot", detail: "Upserts the contact into HubSpot CRM so the lead is always up to date." },
+            { step: 3, label: "Notify Sales (Slack)", detail: "Posts a message to the sales Slack channel so the team knows immediately." },
+            { step: 4, label: "Send Welcome Email", detail: "Sends a welcome email to the new lead via Gmail automatically." },
+            { step: 5, label: "Log to Google Sheets", detail: "Appends the submission to a Google Sheet for tracking and reporting." },
+        ]
+    },
+    {
         title: "TrendWear PH — AI Customer Support Agent",
         description: "Handles customer inquiries 24/7 for a local fashion brand using an AI agent — zero manual replies needed.",
         problemContext: "Built for a local fashion brand that couldn't afford 24/7 customer support staff.",
