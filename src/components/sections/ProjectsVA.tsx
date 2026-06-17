@@ -107,18 +107,18 @@ type VAProjectCardProps = VAProjectProps;
 const FlowSection: React.FC<{ flow: FlowStep[] }> = ({ flow }) => (
     <div className="w-full flex flex-col space-y-3 pt-3 border-t border-gray-100">
         <div className="text-[13px] font-semibold text-gray-400 uppercase tracking-wide">Automation Flow</div>
-        <div className="flex flex-row items-start gap-0 flex-wrap">
+        <div className="flex flex-row items-center gap-0 flex-wrap">
             {flow.map((s, i) => (
                 <React.Fragment key={i}>
-                    <div className="flex flex-col items-center text-center w-[140px]">
-                        <div className="w-8 h-8 rounded-full bg-orange-500 text-white text-[12px] font-bold flex items-center justify-center shrink-0">
+                    <div className="flex flex-col items-center text-center w-[90px]">
+                        <div className="w-6 h-6 rounded-full bg-orange-500 text-white text-[10px] font-bold flex items-center justify-center shrink-0">
                             {s.step}
                         </div>
-                        <div className="text-[12px] font-semibold text-gray-800 mt-1">{s.label}</div>
+                        <div className="text-[10px] font-semibold text-gray-800 mt-1 leading-tight">{s.label}</div>
                         <div className="text-[11px] text-gray-500 mt-0.5 leading-snug hidden">{s.detail}</div>
                     </div>
                     {i < flow.length - 1 && (
-                        <div className="text-orange-300 text-[18px] mt-2 px-1 shrink-0">→</div>
+                        <div className="text-orange-300 text-[14px] px-0.5 shrink-0 mb-4">→</div>
                     )}
                 </React.Fragment>
             ))}
