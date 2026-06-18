@@ -7,12 +7,12 @@ return (
             {/* Left: text */}
             <div className="flex flex-col space-y-4 max-w-xl">
                 <div className="font-bold text-[22px] tracking-wide">JOHN REV PUNO</div>
-                <div className="font-bold text-[18px]">Aspiring VA Automation Specialist</div>
+                <div className="font-bold text-[18px]">Automation Developer with a Software Engineering Foundation</div>
                 <p className="text-[14px] leading-relaxed text-gray-700">
-                    As a software developer transitioning into automation, I'm learning to build workflows using <span className="text-orange-400 font-semibold">n8n</span>, Google Sheets, and AI tools. My portfolio showcases practical projects focused on improving efficiency and reducing manual work.
+                    I design and build automation systems that reduce manual work — using <span className="text-orange-400 font-semibold">n8n</span>, AI integrations, and third-party APIs. A background in software development means I bring structure and technical judgment to every workflow I create, not just the ability to connect apps.
                 </p>
                 <p className="text-[14px] leading-relaxed text-gray-700">
-                    I'm currently seeking opportunities to gain real-world exposure to automation and client-facing projects.
+                    My portfolio covers lead generation pipelines, CRM automations, email workflows, and AI-powered business processes.
                 </p>
 
                 {/* Contact links */}
