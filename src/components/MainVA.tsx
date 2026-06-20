@@ -1,36 +1,28 @@
-import React, { useState } from "react";
+import React from "react";
 import HeroSectionVA from "./sections/HeroSectionVA";
 import ProjectsVA from "./sections/ProjectsVA";
-import SoftwareDevModal from "./sections/SoftwareDevModal";
+import TechStack from "./sections/TechStack";
+import Projects from "./sections/Projects";
+import Hackathons from "./sections/Hackathons";
 
 const MainVA: React.FC = () => {
-    const [modalOpen, setModalOpen] = useState(false);
-
     return (
-        <>
-            <div className="space-y-8">
-                <HeroSectionVA />
-                <ProjectsVA />
+        <div className="space-y-8">
+            <HeroSectionVA />
+            <ProjectsVA />
 
-                {/* Software Development entry point */}
-                <div className="flex flex-col space-y-3">
-                    <p className="text-[13px] text-gray-500">
-                        Full-stack background across mobile, web, and backend — click to explore projects, tech stack, and hackathon highlights.
-                    </p>
-                    <div>
-                        <button
-                            onClick={() => setModalOpen(true)}
-                            style={{ backgroundColor: 'white', borderColor: '#fb923c' }}
-                            className="flex items-center gap-2 px-6 py-3 border-2 text-orange-500 font-bold rounded-xl hover:bg-orange-50 transition-all duration-200"
-                        >
-                            View Software Development ↗
-                        </button>
-                    </div>
+            {/* Software Development */}
+            <div className="flex items-center gap-4">
+                <div className="flex items-center gap-3">
+                    <div className="w-1 h-7 bg-orange-400 rounded-full" />
+                    <div className="font-bold text-[24px] whitespace-nowrap">SOFTWARE DEVELOPMENT</div>
                 </div>
+                <div className="flex-1 h-px bg-gray-300" />
             </div>
-
-            <SoftwareDevModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
-        </>
+            <TechStack />
+            <Projects />
+            <Hackathons />
+        </div>
     );
 };
 
