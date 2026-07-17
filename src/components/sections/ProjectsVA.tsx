@@ -21,38 +21,6 @@ interface VAProjectProps {
 
 const listVAProjects: VAProjectProps[] = [
     {
-        title: "FB Post Automation",
-        description: "Saves 2–3 hours/week by auto-publishing Facebook posts from a Google Sheet — no manual posting needed.",
-        problemContext: "Built for a small business owner who was manually scheduling every post by hand.",
-        whatILearned: "Handling Facebook API rate limits and structuring Google Sheets as a lightweight CMS.",
-        techStack: ["n8n", "Facebook API"],
-        createdDate: "April 19",
-        images: [VaN8nAssets.FbAutomation],
-        flow: [
-            { step: 1, label: "Schedule Trigger", detail: "Runs automatically at a scheduled time — no manual trigger needed." },
-            { step: 2, label: "Fetch Post Data", detail: "Pulls the next scheduled post and image from a Google Sheet." },
-            { step: 3, label: "AI Content Polish", detail: "OpenAI rewrites the caption to improve tone and reach." },
-            { step: 4, label: "Publish via Facebook API", detail: "Posts directly to the Facebook page via the Graph API." },
-            { step: 5, label: "Update Sheet", detail: "Marks the post as done so it won't publish again." },
-        ]
-    },
-    {
-        title: "Email Automation",
-        description: "Filters and auto-responds to incoming emails based on rules — cuts inbox management time significantly.",
-        problemContext: "Built to handle repetitive inbox tasks that were eating up hours each week.",
-        whatILearned: "Structuring email classification logic and handling edge cases in automated reply flows.",
-        techStack: ["n8n", "Gmail / SMTP"],
-        createdDate: "May 20",
-        images: [VaN8nAssets.EmailAutomation],
-        flow: [
-            { step: 1, label: "Gmail Trigger", detail: "Watches for new emails matching a specific label or filter — triggers automatically." },
-            { step: 2, label: "Parse & Classify", detail: "Pulls out sender, subject, and body; identifies what the email is asking for." },
-            { step: 3, label: "Condition Router", detail: "Sends the email to the right branch based on its category." },
-            { step: 4, label: "Draft Reply", detail: "Writes a tailored reply using an AI prompt or pre-set template." },
-            { step: 5, label: "Send & Archive", detail: "Sends the reply via SMTP and archives the thread automatically." },
-        ]
-    },
-    {
         title: "Google Maps Business Lead Generator",
         description: "Pulls and organizes local business leads from Google Maps automatically — no copy-pasting required.",
         problemContext: "Built to replace manual copy-pasting of business info from Google Maps.",
@@ -98,6 +66,54 @@ const listVAProjects: VAProjectProps[] = [
             { step: 3, label: "Knowledge Lookup", detail: "Searches the store's FAQ and catalog for relevant context." },
             { step: 4, label: "Generate Response", detail: "OpenAI writes a helpful, on-brand reply based on that context." },
             { step: 5, label: "Send & Log", detail: "Sends the reply instantly and saves the conversation to a log." },
+        ]
+    },
+    {
+        title: "AI Invoice Processing",
+        description: "Automatically extracts, validates, and routes vendor invoices for approval — no manual data entry needed.",
+        problemContext: "Built to eliminate manual invoice data entry and speed up the approval process for finance teams.",
+        whatILearned: "Combining OCR with AI extraction for structured data, and designing conditional approval routing based on amount thresholds.",
+        techStack: ["n8n", "OCR", "OpenAI", "Google Sheets"],
+        createdDate: "July 17",
+        images: [VaN8nAssets.InvoiceProcessing],
+        flow: [
+            { step: 1, label: "Email Received", detail: "Gmail trigger detects invoice PDF attachment." },
+            { step: 2, label: "OCR & Extract", detail: "Text pulled from PDF, AI structures it into vendor, amount, dates." },
+            { step: 3, label: "Validate & De-dupe", detail: "Checks required fields and flags duplicates." },
+            { step: 4, label: "Approval Routing", detail: "Auto-approves under $500, sends manager approval email for larger amounts." },
+            { step: 5, label: "Log & Archive", detail: "Updates Google Sheet, files PDF, notifies finance." },
+        ]
+    },
+    {
+        title: "Email Automation",
+        description: "Filters and auto-responds to incoming emails based on rules — cuts inbox management time significantly.",
+        problemContext: "Built to handle repetitive inbox tasks that were eating up hours each week.",
+        whatILearned: "Structuring email classification logic and handling edge cases in automated reply flows.",
+        techStack: ["n8n", "Gmail / SMTP"],
+        createdDate: "May 20",
+        images: [VaN8nAssets.EmailAutomation],
+        flow: [
+            { step: 1, label: "Gmail Trigger", detail: "Watches for new emails matching a specific label or filter — triggers automatically." },
+            { step: 2, label: "Parse & Classify", detail: "Pulls out sender, subject, and body; identifies what the email is asking for." },
+            { step: 3, label: "Condition Router", detail: "Sends the email to the right branch based on its category." },
+            { step: 4, label: "Draft Reply", detail: "Writes a tailored reply using an AI prompt or pre-set template." },
+            { step: 5, label: "Send & Archive", detail: "Sends the reply via SMTP and archives the thread automatically." },
+        ]
+    },
+    {
+        title: "FB Post Automation",
+        description: "Saves 2–3 hours/week by auto-publishing Facebook posts from a Google Sheet — no manual posting needed.",
+        problemContext: "Built for a small business owner who was manually scheduling every post by hand.",
+        whatILearned: "Handling Facebook API rate limits and structuring Google Sheets as a lightweight CMS.",
+        techStack: ["n8n", "Facebook API"],
+        createdDate: "April 19",
+        images: [VaN8nAssets.FbAutomation],
+        flow: [
+            { step: 1, label: "Schedule Trigger", detail: "Runs automatically at a scheduled time — no manual trigger needed." },
+            { step: 2, label: "Fetch Post Data", detail: "Pulls the next scheduled post and image from a Google Sheet." },
+            { step: 3, label: "AI Content Polish", detail: "OpenAI rewrites the caption to improve tone and reach." },
+            { step: 4, label: "Publish via Facebook API", detail: "Posts directly to the Facebook page via the Graph API." },
+            { step: 5, label: "Update Sheet", detail: "Marks the post as done so it won't publish again." },
         ]
     },
 ]
