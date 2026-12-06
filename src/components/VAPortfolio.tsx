@@ -1,10 +1,10 @@
 import React from "react";
 import { Images } from "../assets/Assets";
 import ProjectsVA from "./sections/ProjectsVA";
+import { postPurchaseImages } from "../data/caseStudyImages";
 import CaseStudies, { SectionTitle, type CaseStudy } from "./sections/CaseStudies";
 
-// Add screenshots/GIFs by importing them and listing them in `media`, e.g.
-//   import cartFlow from "../assets/va/abandoned-cart-flow.png";  ->  media: [cartFlow]
+// Add screenshots to a case study with `media` (see src/data/caseStudyImages.ts).
 // Abandoned Cart is listed first because it's the strongest piece.
 const caseStudies: CaseStudy[] = [
     {
@@ -20,6 +20,7 @@ const caseStudies: CaseStudy[] = [
         problem: "Every new order needs a prompt, branded confirmation, but sending these by hand doesn't scale.",
         solution: "A Shopify \"Placed Order\" event triggers a Klaviyo flow that sends a personalized thank-you email automatically.",
         tools: ["Shopify", "Klaviyo"],
+        media: postPurchaseImages,
         result: "Every customer gets an instant, personalized confirmation without manual work.",
     },
     {

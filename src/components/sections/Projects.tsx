@@ -1,6 +1,7 @@
 import { Images, FundlineAssets, MobileESSAssets, EnstackAssets, KonsultaMDAssets, GlobeOneAssets, FanhubAssets, HomeCreditAssets } from "../../assets/Assets";
-import React from "react";
+import React, { useState } from "react";
 import Slider from "react-slick";
+import Lightbox from "../Lightbox";
 
 interface MediaProps {
     title?: string,
@@ -173,7 +174,14 @@ const ProjectCard: React.FC<ProjectProps> = ({
     description,
     techStack = [],
 }) => {
+    const [lightboxAt, setLightboxAt] = useState<number | null>(null);
 
+    // Only images expand; videos keep their own controls.
+    const imageList = (listImages ?? []).filter(m => m.type === 'image');
+    const openLightbox = (src: string) => {
+        const i = imageList.findIndex(m => m.src === src);
+        if (i >= 0) setLightboxAt(i);
+    };
 
     return <>
         <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[590px]">
@@ -196,7 +204,7 @@ const ProjectCard: React.FC<ProjectProps> = ({
                 <img src={Images.Spongebob2} alt={title} className="h-100 mb-2 self-center w-full" />
             }
             <div className="w-full max-w-3xl ">
-                <Slider {...settings}>
+                <Slider {...settings} autoplay={lightboxAt === null}>
                     {listImages?.map((item, index) => (
                         <div key={index} className="flex justify-center items-center">
                             {
@@ -204,7 +212,8 @@ const ProjectCard: React.FC<ProjectProps> = ({
                                 <img
                                     src={item.src}
                                     alt={`Slide ${index}`}
-                                    className="w-auto h-100 object-contain mx-auto"
+                                    className="w-auto h-100 object-contain mx-auto cursor-zoom-in"
+                                    onClick={() => openLightbox(item.src)}
                                 />
                             }
                             {
@@ -222,6 +231,13 @@ const ProjectCard: React.FC<ProjectProps> = ({
                     ))}
                 </Slider>
             </div>
+            {lightboxAt !== null && (
+                <Lightbox
+                    images={imageList.map(m => ({ src: m.src, caption: m.title ?? title }))}
+                    startIndex={lightboxAt}
+                    onClose={() => setLightboxAt(null)}
+                />
+            )}
             {techStack.length != 0 && <div className="text-[12px] flex flex-col items-start">
                 <div className="text-blue-500 font-bold text-[14px]">Tech Stack</div>
                 <div className="flex flex-wrap">

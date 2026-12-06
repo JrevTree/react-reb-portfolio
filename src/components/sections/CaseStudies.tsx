@@ -1,4 +1,6 @@
 import React from "react";
+import ImageCarousel from "../ImageCarousel";
+import type { CaseImage } from "../../data/caseStudyImages";
 
 export interface CaseStudy {
     title: string;
@@ -7,7 +9,7 @@ export interface CaseStudy {
     tools: string[];
     result: string;
     highlight?: string;        // key detail that signals skill
-    media?: string[];          // screenshots / GIFs (imported asset URLs)
+    media?: CaseImage[];       // screenshots with captions -> carousel + lightbox
     inProgress?: boolean;
 }
 
@@ -45,10 +47,8 @@ const CaseStudyCard: React.FC<CaseStudy> = ({ title, problem, solution, tools, r
             <p className="text-[12px] text-left text-orange-700 bg-orange-50 border border-orange-100 rounded-lg px-3 py-2">{highlight}</p>
         )}
         {media.length > 0 && (
-            <div className="w-full flex flex-col gap-3 pt-3 border-t border-gray-100">
-                {media.map((src, i) => (
-                    <img key={i} src={src} alt={`${title} ${i + 1}`} className="w-full rounded-lg object-contain border border-gray-100" />
-                ))}
+            <div className="w-full pt-3 border-t border-gray-100">
+                <ImageCarousel images={media} />
             </div>
         )}
         <div className="w-full pt-3 border-t border-gray-100">

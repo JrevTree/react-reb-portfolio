@@ -1,4 +1,5 @@
-import React from "react";
+import React, { useState } from "react";
+import Lightbox from "../Lightbox";
 
 import { VaN8nAssets } from "../../assets/Assets";
 
@@ -143,6 +144,8 @@ const FlowSection: React.FC<{ flow: FlowStep[] }> = ({ flow }) => (
 );
 
 const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, problemContext, whatILearned, techStack = [], images = [], flow = [] }) => {
+    const [lightboxAt, setLightboxAt] = useState<number | null>(null);
+
     return (
         <div className="flex flex-col px-8 py-6 border border-orange-400 rounded-xl bg-white items-start space-y-3 shadow-orange-100 shadow-lg">
             {/* Header */}
@@ -189,7 +192,8 @@ const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, probl
                                         key={i}
                                         src={src}
                                         alt={`${title} preview ${i + 1}`}
-                                        className="w-full rounded-lg object-contain object-top border border-gray-100"
+                                        className="w-full rounded-lg object-contain object-top border border-gray-100 cursor-zoom-in"
+                                        onClick={() => setLightboxAt(i)}
                                     />
                                 ))}
                             </div>
@@ -207,6 +211,14 @@ const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, probl
                     )}
                 </div>
             </div>
+
+            {lightboxAt !== null && (
+                <Lightbox
+                    images={images.map(src => ({ src, caption: title }))}
+                    startIndex={lightboxAt}
+                    onClose={() => setLightboxAt(null)}
+                />
+            )}
         </div>
     );
 }

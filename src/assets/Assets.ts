@@ -134,3 +134,15 @@ export const VaN8nAssets = {
     WebsiteSubmission: VaN8nWebsiteSubmission,
     InvoiceProcessing: VaN8nInvoiceProcessing,
 }
+
+import Flow1Canvas from "./klaviyo/flow1/flow_canvas.png";
+import Flow1TriggerProof from "./klaviyo/flow1/trigger_proof.png";
+import Flow1RecipientActivity from "./klaviyo/flow1/recipient_activity.png";
+import Flow1GmailInbox from "./klaviyo/flow1/gmail_inbox.png";
+
+export const Flow1Assets = {
+    FlowCanvas: Flow1Canvas,
+    TriggerProof: Flow1TriggerProof,
+    RecipientActivity: Flow1RecipientActivity,
+    GmailInbox: Flow1GmailInbox,
+}
