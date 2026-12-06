@@ -41,7 +41,7 @@ const caseStudies: CaseStudy[] = [
 
 // Paste your Cal.com / Calendly link here (e.g. "https://cal.com/your-name/intro").
 // While empty, the booking buttons are hidden so there's no dead link.
-const BOOKING_URL = "";
+const BOOKING_URL = "https://cal.com/john-rev-puno/30min";
 
 const skills: { group: string; items: string }[] = [
     { group: "E-commerce", items: "Shopify (Liquid, theme customization, Admin API, webhooks)" },
