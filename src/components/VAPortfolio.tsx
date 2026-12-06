@@ -1,53 +1,66 @@
 import React from "react";
 import { Images } from "../assets/Assets";
 import ProjectsVA from "./sections/ProjectsVA";
-import VASection, { type VAItem } from "./sections/VASection";
+import CaseStudies, { SectionTitle, type CaseStudy } from "./sections/CaseStudies";
 
-// TODO: replace these placeholders with your real Shopify / CRM work.
-const shopifyProjects: VAItem[] = [
+// Add screenshots/GIFs by importing them and listing them in `media`, e.g.
+//   import cartFlow from "../assets/va/abandoned-cart-flow.png";  ->  media: [cartFlow]
+// Abandoned Cart is listed first because it's the strongest piece.
+const caseStudies: CaseStudy[] = [
     {
-        title: "Shopify Store Setup — Your Project Here",
-        description: "Short description of the store you built or managed.",
-        techStack: ["Shopify", "Liquid"],
-        highlights: ["Product & collection setup", "Theme customization", "Payment & shipping config"],
+        title: "Abandoned Cart Recovery",
+        problem: "Roughly 70% of online shoppers abandon checkout before buying — lost revenue with no way to follow up.",
+        solution: "A Shopify \"Checkout Started\" trigger starts a Klaviyo flow with a time delay, a conditional check that skips anyone who already purchased, and a recovery email that pulls the actual abandoned product name and the customer's first name.",
+        tools: ["Shopify", "Klaviyo"],
+        highlight: "Conditional logic ensures customers who already purchased never receive a redundant email.",
+        result: "Recovers lost sales automatically, with no manual follow-up.",
     },
     {
-        title: "Shopify Order Automation — Your Project Here",
-        description: "Short description of an order / inventory workflow.",
-        techStack: ["Shopify", "n8n"],
-        highlights: ["Order notifications", "Inventory sync"],
+        title: "Post-Purchase Follow-Up",
+        problem: "Every new order needs a prompt, branded confirmation, but sending these by hand doesn't scale.",
+        solution: "A Shopify \"Placed Order\" event triggers a Klaviyo flow that sends a personalized thank-you email automatically.",
+        tools: ["Shopify", "Klaviyo"],
+        result: "Every customer gets an instant, personalized confirmation without manual work.",
+    },
+    {
+        title: "Segmented Sale Campaign",
+        problem: "Sending the same promo to everyone devalues loyal customers and annoys first-time buyers.",
+        solution: "Built a dynamic \"Recent Purchasers – 30 Days\" segment that updates itself, then sent a targeted campaign to just that group.",
+        tools: ["Shopify", "Klaviyo"],
+        result: "Promotions reach the right audience, and the segment keeps itself current.",
+    },
+    {
+        title: "Shopify + Klaviyo + n8n Integration",
+        problem: "Business owners juggle several tools with no single view of what's happening.",
+        solution: "n8n listens for new Shopify orders via webhook, logs the details to a Google Sheet or sends a Slack/Discord notification, and can update a custom property on the Klaviyo profile.",
+        tools: ["Shopify", "Klaviyo", "n8n"],
+        result: "Connects the tools without manual data entry.",
+        inProgress: true,
     },
 ];
 
-const crmProjects: VAItem[] = [
-    {
-        title: "CRM Pipeline Setup — Your Project Here",
-        description: "Short description of a CRM you configured.",
-        techStack: ["HubSpot"],
-        highlights: ["Deal stages & pipelines", "Contact import & cleanup"],
-    },
-    {
-        title: "CRM Follow-up Automation — Your Project Here",
-        description: "Short description of a CRM automation.",
-        techStack: ["HubSpot", "n8n", "Gmail"],
-        highlights: ["Lead capture", "Automated follow-up emails"],
-    },
+const skills: { group: string; items: string }[] = [
+    { group: "E-commerce", items: "Shopify (Liquid, theme customization, Admin API, webhooks)" },
+    { group: "Marketing Automation", items: "Klaviyo (Flows, Segments, Campaigns, personalization)" },
+    { group: "Automation / Integration", items: "n8n (webhooks, API integrations, workflow logic)" },
+    { group: "Background", items: "Full-stack development (JavaScript, API integrations, debugging)" },
 ];
 
 const VAPortfolio: React.FC = () => (
     <div className="space-y-8">
+        {/* Hero */}
         <div className="flex flex-row items-center gap-8 bg-white text-black rounded-xl px-12 py-10 min-h-[300px] shadow-md">
             <div className="flex flex-col space-y-4 max-w-xl">
                 <div className="font-bold text-[22px] tracking-wide">JOHN REV PUNO</div>
-                <div className="font-bold text-[18px]">Virtual Assistant — Shopify, n8n Automation &amp; CRM</div>
+                <div className="font-bold text-[18px]">
+                    I connect <span className="text-orange-400">Shopify</span>, <span className="text-orange-400">Klaviyo</span>, and <span className="text-orange-400">n8n</span> so stores run on autopilot.
+                </div>
                 <p className="text-[14px] leading-relaxed text-gray-700">
-                    I help businesses run smoother: setting up and managing <span className="text-orange-400 font-semibold">Shopify</span> stores,
-                    building <span className="text-orange-400 font-semibold">n8n</span> automations, and keeping <span className="text-orange-400 font-semibold">CRM</span> pipelines organized.
+                    Helping small e-commerce brands automate order follow-ups, recover abandoned carts, and sync their tools — without hiring a full-time developer.
                 </p>
-                <div className="flex flex-row gap-4 pt-1 text-[13px]">
-                    <a href="mailto:puno.jrev@gmail.com">puno.jrev@gmail.com</a>
-                    <a href="https://www.linkedin.com/in/john-rev-puno-98066a187/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://github.com/JrevTree" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <div className="flex flex-row gap-3 pt-1">
+                    <a href="#case-studies" className="text-[13px] font-semibold px-4 py-2 rounded-lg bg-orange-500 !text-white hover:bg-orange-600">See my work</a>
+                    <a href="#contact" className="text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50">Contact me</a>
                 </div>
             </div>
             <div className="flex items-center justify-center shrink-0 ml-auto">
@@ -55,9 +68,44 @@ const VAPortfolio: React.FC = () => (
             </div>
         </div>
 
-        <VASection heading="SHOPIFY PROJECTS" items={shopifyProjects} />
+        {/* About */}
+        <div className="flex flex-col space-y-2">
+            <SectionTitle>ABOUT</SectionTitle>
+            <div className="bg-white rounded-xl px-8 py-6 shadow-md text-[14px] leading-relaxed text-gray-700 text-left">
+                I'm a software developer turned automation specialist. Years of working with API integrations, debugging, and workflow logic
+                mean my automations are built to be reliable, not just connected. I focus on Shopify, Klaviyo, and n8n — a specialist
+                for e-commerce brands, not a generic virtual assistant.
+            </div>
+        </div>
+
+        {/* Case studies */}
+        <div id="case-studies"><CaseStudies items={caseStudies} /></div>
+
+        {/* More n8n work (existing) */}
         <ProjectsVA />
-        <VASection heading="CRM PROJECTS" items={crmProjects} />
+
+        {/* Skills */}
+        <div className="flex flex-col space-y-2">
+            <SectionTitle>SKILLS &amp; TOOLS</SectionTitle>
+            <div className="grid grid-cols-2 gap-4">
+                {skills.map((s, i) => (
+                    <div key={i} className="bg-white rounded-xl px-6 py-4 shadow-md text-left">
+                        <div className="text-[13px] font-semibold text-orange-600">{s.group}</div>
+                        <div className="text-[13px] text-gray-700">{s.items}</div>
+                    </div>
+                ))}
+            </div>
+        </div>
+
+        {/* Contact */}
+        <div id="contact" className="flex flex-col space-y-2">
+            <SectionTitle>CONTACT</SectionTitle>
+            <div className="bg-white rounded-xl px-8 py-6 shadow-md flex flex-row flex-wrap gap-6 text-[14px]">
+                <a href="mailto:puno.jrev@gmail.com">puno.jrev@gmail.com</a>
+                <a href="https://www.linkedin.com/in/john-rev-puno-98066a187/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/JrevTree" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
     </div>
 );
 
