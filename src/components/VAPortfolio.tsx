@@ -82,6 +82,9 @@ const VAPortfolio: React.FC = () => (
                 I'm a software developer turned automation specialist. Years of working with API integrations, debugging, and workflow logic
                 mean my automations are built to be reliable, not just connected. I focus on Shopify, Klaviyo, and n8n — a specialist
                 for e-commerce brands, not a generic virtual assistant.
+                <div className="pt-3">
+                    <a href="/" className="text-[13px] font-semibold">Also a full-stack developer → see my dev work</a>
+                </div>
             </div>
         </div>
 
