@@ -64,9 +64,9 @@ const VAPortfolio: React.FC = () => (
                 </p>
                 <div className="flex flex-row gap-3 pt-1">
                     {BOOKING_URL && (
-                        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="text-[13px] font-semibold px-4 py-2 rounded-lg bg-black !text-white hover:bg-gray-800">Book a free consultation</a>
+                        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="text-[13px] font-semibold px-4 py-2 rounded-lg bg-orange-500 !text-white hover:bg-orange-600">Book a free consultation</a>
                     )}
-                    <a href="#case-studies" className="text-[13px] font-semibold px-4 py-2 rounded-lg bg-orange-500 !text-white hover:bg-orange-600">See my work</a>
+                    <a href="#case-studies" className="text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50">See my work</a>
                     <a href="#contact" className="text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50">Contact me</a>
                 </div>
             </div>
@@ -83,7 +83,7 @@ const VAPortfolio: React.FC = () => (
                 mean my automations are built to be reliable, not just connected. I focus on Shopify, Klaviyo, and n8n — a specialist
                 for e-commerce brands, not a generic virtual assistant.
                 <div className="pt-3">
-                    <a href="/" className="text-[13px] font-semibold">Also a full-stack developer → see my dev work</a>
+                    <a href="/" className="text-[13px] font-semibold !text-orange-600 hover:!text-orange-700">Also a full-stack developer → see my dev work</a>
                 </div>
             </div>
         </div>
@@ -114,9 +114,9 @@ const VAPortfolio: React.FC = () => (
                 {BOOKING_URL && (
                     <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="font-semibold px-4 py-2 rounded-lg bg-orange-500 !text-white hover:bg-orange-600">Book a free 30-min intro call</a>
                 )}
-                <a href="mailto:puno.jrev@gmail.com">puno.jrev@gmail.com</a>
-                <a href="https://www.linkedin.com/in/john-rev-puno-98066a187/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://github.com/JrevTree" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:puno.jrev@gmail.com" className="font-semibold !text-orange-600 hover:!text-orange-700">puno.jrev@gmail.com</a>
+                <a href="https://www.linkedin.com/in/john-rev-puno-98066a187/" target="_blank" rel="noopener noreferrer" className="font-semibold !text-orange-600 hover:!text-orange-700">LinkedIn</a>
+                <a href="https://github.com/JrevTree" target="_blank" rel="noopener noreferrer" className="font-semibold !text-orange-600 hover:!text-orange-700">GitHub</a>
             </div>
         </div>
 

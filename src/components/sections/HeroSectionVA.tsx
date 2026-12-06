@@ -14,7 +14,7 @@ return (
                 <p className="text-[14px] leading-relaxed text-gray-700">
                     Below are my tech stack, software projects, and hackathons.
                 </p>
-                <a href="/VA-Portfolio" className="text-[13px] font-semibold">Looking for automation help? → See my VA portfolio</a>
+                <a href="/VA-Portfolio" className="text-[13px] font-semibold !text-orange-600 hover:!text-orange-700">Looking for automation help? → See my VA portfolio</a>
 
                 {/* Contact links */}
                 <div className="flex flex-row gap-4 pt-1">
