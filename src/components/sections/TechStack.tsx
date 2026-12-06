@@ -17,13 +17,10 @@ const listBackEnd: TechCardProps[] = [
     { title: 'Flask', imageUri: Images.Flask },
     { title: 'ASP.NET', imageUri: Images.AspNet },
     { title: 'Django', imageUri: Images.Django },
-    { title: 'Amazon SQS', imageUri: Images.AmazonSQS },
-    { title: 'Amazon Lambda', imageUri: Images.AmazonLambda },
 ]
 
 const listDatabase: TechCardProps[] = [
     { title: 'PostgreSQL', imageUri: Images.PostgreSql },
-    { title: 'CouchDB', imageUri: Images.CouchDb },
     { title: 'MySQL', imageUri: Images.MsSql },
 ]
 
