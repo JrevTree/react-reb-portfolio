@@ -116,6 +116,11 @@ const VAPortfolio: React.FC = () => (
                 <a href="https://github.com/JrevTree" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
         </div>
+
+        {/* Link to software dev portfolio */}
+        <div className="flex justify-center pb-8">
+            <a href="/" className="text-[14px] font-semibold px-5 py-2.5 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50">See my software dev projects →</a>
+        </div>
     </div>
 );
 

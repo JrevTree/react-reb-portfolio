@@ -4,7 +4,8 @@
       "Bash(npm run *)",
       "Bash(git config *)",
       "Bash(python -)",
-      "Bash(npx tsc *)"
+      "Bash(npx tsc *)",
+      "Bash(npx vite *)"
     ]
   }
 }

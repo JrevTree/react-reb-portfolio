@@ -7,12 +7,12 @@ return (
             {/* Left: text */}
             <div className="flex flex-col space-y-4 max-w-xl">
                 <div className="font-bold text-[22px] tracking-wide">JOHN REV PUNO</div>
-                <div className="font-bold text-[18px]">Automation Developer with a Software Engineering Foundation</div>
+                <div className="font-bold text-[18px]">Full-Stack Developer</div>
                 <p className="text-[14px] leading-relaxed text-gray-700">
-                    I design and build automation systems that reduce manual work — using <span className="text-orange-400 font-semibold">n8n</span>, AI integrations, and third-party APIs. A background in software development means I bring structure and technical judgment to every workflow I create, not just the ability to connect apps.
+                    I build efficient, scalable, and user-friendly applications. I enjoy solving real-world problems through technology and continuously learning new ways to improve my craft.
                 </p>
                 <p className="text-[14px] leading-relaxed text-gray-700">
-                    My portfolio covers lead generation pipelines, CRM automations, email workflows, and AI-powered business processes.
+                    Below are my tech stack, software projects, and hackathons.
                 </p>
 
                 {/* Contact links */}
