@@ -39,6 +39,10 @@ const caseStudies: CaseStudy[] = [
     },
 ];
 
+// Paste your Cal.com / Calendly link here (e.g. "https://cal.com/your-name/intro").
+// While empty, the booking buttons are hidden so there's no dead link.
+const BOOKING_URL = "";
+
 const skills: { group: string; items: string }[] = [
     { group: "E-commerce", items: "Shopify (Liquid, theme customization, Admin API, webhooks)" },
     { group: "Marketing Automation", items: "Klaviyo (Flows, Segments, Campaigns, personalization)" },
@@ -59,6 +63,9 @@ const VAPortfolio: React.FC = () => (
                     Helping small e-commerce brands automate order follow-ups, recover abandoned carts, and sync their tools — without hiring a full-time developer.
                 </p>
                 <div className="flex flex-row gap-3 pt-1">
+                    {BOOKING_URL && (
+                        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="text-[13px] font-semibold px-4 py-2 rounded-lg bg-black !text-white hover:bg-gray-800">Book a free consultation</a>
+                    )}
                     <a href="#case-studies" className="text-[13px] font-semibold px-4 py-2 rounded-lg bg-orange-500 !text-white hover:bg-orange-600">See my work</a>
                     <a href="#contact" className="text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50">Contact me</a>
                 </div>
@@ -100,7 +107,10 @@ const VAPortfolio: React.FC = () => (
         {/* Contact */}
         <div id="contact" className="flex flex-col space-y-2">
             <SectionTitle>CONTACT</SectionTitle>
-            <div className="bg-white rounded-xl px-8 py-6 shadow-md flex flex-row flex-wrap gap-6 text-[14px]">
+            <div className="bg-white rounded-xl px-8 py-6 shadow-md flex flex-row flex-wrap items-center gap-6 text-[14px]">
+                {BOOKING_URL && (
+                    <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="font-semibold px-4 py-2 rounded-lg bg-orange-500 !text-white hover:bg-orange-600">Book a free 30-min intro call</a>
+                )}
                 <a href="mailto:puno.jrev@gmail.com">puno.jrev@gmail.com</a>
                 <a href="https://www.linkedin.com/in/john-rev-puno-98066a187/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://github.com/JrevTree" target="_blank" rel="noopener noreferrer">GitHub</a>
