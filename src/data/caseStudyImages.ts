@@ -1,4 +1,4 @@
-import { Flow1Assets } from "../assets/Assets";
+import { Flow1Assets, Flow2Assets } from "../assets/Assets";
 
 export interface CaseImage {
     src: string;
@@ -24,5 +24,29 @@ export const postPurchaseImages: CaseImage[] = [
     {
         src: Flow1Assets.GmailInbox,
         caption: "The confirmation email, received and personalized, landing in the inbox.",
+    },
+];
+
+// Order: logic -> conditional split -> personalized subject -> finished email -> real trigger.
+export const abandonedCartImages: CaseImage[] = [
+    {
+        src: Flow2Assets.FlowCanvas,
+        caption: "Flow logic: delay, then a conditional check before the recovery email.",
+    },
+    {
+        src: Flow2Assets.SplitNode,
+        caption: "Conditional split — skips anyone who already completed their purchase.",
+    },
+    {
+        src: Flow2Assets.EmailContent,
+        caption: "Subject line personalized with the customer's first name.",
+    },
+    {
+        src: Flow2Assets.EmailContent2,
+        caption: "Finished email — greets the customer by name and sends them back to their cart.",
+    },
+    {
+        src: Flow2Assets.TriggerProof,
+        caption: "A real abandoned checkout — the event that triggers the flow.",
     },
 ];

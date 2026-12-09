@@ -1,7 +1,7 @@
 import React from "react";
 import { Images } from "../assets/Assets";
 import ProjectsVA from "./sections/ProjectsVA";
-import { postPurchaseImages } from "../data/caseStudyImages";
+import { postPurchaseImages, abandonedCartImages } from "../data/caseStudyImages";
 import CaseStudies, { SectionTitle, type CaseStudy } from "./sections/CaseStudies";
 
 // Add screenshots to a case study with `media` (see src/data/caseStudyImages.ts).
@@ -13,6 +13,7 @@ const caseStudies: CaseStudy[] = [
         solution: "A Shopify \"Checkout Started\" trigger starts a Klaviyo flow with a time delay, a conditional check that skips anyone who already purchased, and a recovery email that pulls the actual abandoned product name and the customer's first name.",
         tools: ["Shopify", "Klaviyo"],
         highlight: "Conditional logic ensures customers who already purchased never receive a redundant email.",
+        media: abandonedCartImages,
         result: "Recovers lost sales automatically, with no manual follow-up.",
     },
     {

@@ -146,3 +146,20 @@ export const Flow1Assets = {
     RecipientActivity: Flow1RecipientActivity,
     GmailInbox: Flow1GmailInbox,
 }
+
+
+import Flow2Canvas from "./klaviyo/flow2/flow.png";
+import Flow2SplitNode from "./klaviyo/flow2/split_node.png";
+import Flow2EmailContent from "./klaviyo/flow2/email_content.png";
+import Flow2EmailContent2 from "./klaviyo/flow2/email_content2.png";
+import Flow2TriggerProof from "./klaviyo/flow2/trigger_proof.png";
+// email_proof.png is intentionally not imported: it shows an older test send ("BACK IN STOCK" / Lorem ipsum).
+// Add recipient_activity.png here once exported.
+
+export const Flow2Assets = {
+    FlowCanvas: Flow2Canvas,
+    SplitNode: Flow2SplitNode,
+    EmailContent: Flow2EmailContent,
+    EmailContent2: Flow2EmailContent2,
+    TriggerProof: Flow2TriggerProof,
+}
