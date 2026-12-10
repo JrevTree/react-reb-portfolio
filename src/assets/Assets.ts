@@ -163,3 +163,15 @@ export const Flow2Assets = {
     EmailContent2: Flow2EmailContent2,
     TriggerProof: Flow2TriggerProof,
 }
+
+
+import Flow3SegmentCondition from "./klaviyo/flow3/segment_condition.png";
+import Flow3Segment from "./klaviyo/flow3/segment.png";
+import Flow3SendConfirmation from "./klaviyo/flow3/send_confirmation.png";
+// Add email_design.png and recipient_activity.png here once the v2 campaign has sent (Delivered > 0).
+
+export const Flow3Assets = {
+    SegmentCondition: Flow3SegmentCondition,
+    Segment: Flow3Segment,
+    SendConfirmation: Flow3SendConfirmation,
+}

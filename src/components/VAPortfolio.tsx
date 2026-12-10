@@ -1,7 +1,7 @@
 import React from "react";
 import { Images } from "../assets/Assets";
 import ProjectsVA from "./sections/ProjectsVA";
-import { postPurchaseImages, abandonedCartImages } from "../data/caseStudyImages";
+import { postPurchaseImages, abandonedCartImages, segmentedCampaignImages } from "../data/caseStudyImages";
 import CaseStudies, { SectionTitle, type CaseStudy } from "./sections/CaseStudies";
 
 // Add screenshots to a case study with `media` (see src/data/caseStudyImages.ts).
@@ -29,6 +29,7 @@ const caseStudies: CaseStudy[] = [
         problem: "Sending the same promo to everyone devalues loyal customers and annoys first-time buyers.",
         solution: "Built a dynamic \"Recent Purchasers – 30 Days\" segment that updates itself, then sent a targeted campaign to just that group.",
         tools: ["Shopify", "Klaviyo"],
+        media: segmentedCampaignImages,
         result: "Promotions reach the right audience, and the segment keeps itself current.",
     },
     {

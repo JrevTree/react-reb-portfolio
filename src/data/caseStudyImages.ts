@@ -1,4 +1,4 @@
-import { Flow1Assets, Flow2Assets } from "../assets/Assets";
+import { Flow1Assets, Flow2Assets, Flow3Assets } from "../assets/Assets";
 
 export interface CaseImage {
     src: string;
@@ -48,5 +48,22 @@ export const abandonedCartImages: CaseImage[] = [
     {
         src: Flow2Assets.TriggerProof,
         caption: "A real abandoned checkout — the event that triggers the flow.",
+    },
+];
+
+// Order: rule -> segment populated -> campaign targeted to it.
+// TODO: add the finished email design and recipient activity (Delivered > 0) once the campaign sends.
+export const segmentedCampaignImages: CaseImage[] = [
+    {
+        src: Flow3Assets.SegmentCondition,
+        caption: "A dynamic segment rule: customers who placed an order in the last 30 days.",
+    },
+    {
+        src: Flow3Assets.Segment,
+        caption: "The segment fills itself with matching customers — no manual list management.",
+    },
+    {
+        src: Flow3Assets.SendConfirmation,
+        caption: "Campaign scheduled to the segment: 2 recipients, Smart Sending off.",
     },
 ];
