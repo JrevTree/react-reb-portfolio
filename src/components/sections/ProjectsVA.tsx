@@ -182,7 +182,7 @@ const ProjectsVA: React.FC = () => {
                 <div className="w-1 h-7 bg-orange-400 rounded-full" />
                 <div className="font-bold text-[24px]">N8N AUTOMATION PROJECTS</div>
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-4 [&>*:last-child:nth-child(odd)]:col-span-2 [&>*:last-child:nth-child(odd)]:justify-self-center [&>*:last-child:nth-child(odd)]:w-[calc(50%-0.5rem)]">
                 {listVAProjects.map((item, index) => (
                     <VAProjectCard key={index} {...item} />
                 ))}
