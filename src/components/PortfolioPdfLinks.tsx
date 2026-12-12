@@ -2,13 +2,27 @@ import React from "react";
 
 const PDF_URL = "/John-Rev-Puno-Portfolio.pdf";
 
-const btn = "text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50";
+const btn = "inline-flex items-center gap-2 text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50";
+const icon = "w-4 h-4 shrink-0";
+
+const FileIcon = () => (
+    <svg className={icon} fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+        <path d="M14 2v6h6M8 13h8M8 17h5" />
+    </svg>
+);
+
+const DownloadIcon = () => (
+    <svg className={icon} fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 3v12M7 10l5 5 5-5M4 21h16" />
+    </svg>
+);
 
 // View opens the PDF in a new tab; Download saves it as a file.
 const PortfolioPdfLinks: React.FC = () => (
     <div className="flex flex-row flex-wrap gap-3">
-        <a href={PDF_URL} target="_blank" rel="noopener noreferrer" className={btn}>View portfolio (PDF)</a>
-        <a href={PDF_URL} download="John-Rev-Puno-Portfolio.pdf" className={btn}>Download PDF</a>
+        <a href={PDF_URL} target="_blank" rel="noopener noreferrer" className={btn}><FileIcon />View portfolio (PDF)</a>
+        <a href={PDF_URL} download="John-Rev-Puno-Portfolio.pdf" className={btn}><DownloadIcon />Download PDF</a>
     </div>
 );
 
