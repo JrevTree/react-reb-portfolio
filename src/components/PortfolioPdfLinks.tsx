@@ -1,6 +1,9 @@
 import React from "react";
 
-const PDF_URL = "/John-Rev-Puno-Portfolio.pdf";
+// The PDF lives on Google Drive (shared: anyone with the link), so updating the file there updates the site.
+const DRIVE_FILE_ID = "1SUhQb5PwsNoiKjKLWuRIL91sKiMlxvzI";
+const VIEW_URL = `https://drive.google.com/file/d/${DRIVE_FILE_ID}/view?usp=sharing`;
+const DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${DRIVE_FILE_ID}`;
 
 const btn = "inline-flex items-center gap-2 text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50";
 const icon = "w-4 h-4 shrink-0";
@@ -18,11 +21,11 @@ const DownloadIcon = () => (
     </svg>
 );
 
-// View opens the PDF in a new tab; Download saves it as a file.
+// View opens the Drive viewer in a new tab; Download uses Drive's direct-download link.
 const PortfolioPdfLinks: React.FC = () => (
     <div className="flex flex-row flex-wrap gap-3">
-        <a href={PDF_URL} target="_blank" rel="noopener noreferrer" className={btn}><FileIcon />View portfolio (PDF)</a>
-        <a href={PDF_URL} download="John-Rev-Puno-Portfolio.pdf" className={btn}><DownloadIcon />Download PDF</a>
+        <a href={VIEW_URL} target="_blank" rel="noopener noreferrer" className={btn}><FileIcon />View portfolio (PDF)</a>
+        <a href={DOWNLOAD_URL} className={btn}><DownloadIcon />Download PDF</a>
     </div>
 );
 
