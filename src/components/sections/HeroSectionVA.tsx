@@ -1,4 +1,5 @@
 import React from "react";
+import PortfolioPdfLinks from "../PortfolioPdfLinks";
 import { Images } from "../../assets/Assets";
 
 const HeroSectionVA: React.FC = () => {
@@ -56,6 +57,7 @@ return (
                         <span className="font-medium">JrevTree</span>
                     </a>
                 </div>
+                <PortfolioPdfLinks />
             </div>
 
             {/* Right: Groot image */}

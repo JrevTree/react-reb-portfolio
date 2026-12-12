@@ -1,5 +1,6 @@
 import React from "react";
 import { Images } from "../assets/Assets";
+import PortfolioPdfLinks from "./PortfolioPdfLinks";
 import ProjectsVA from "./sections/ProjectsVA";
 import { postPurchaseImages, abandonedCartImages, segmentedCampaignImages } from "../data/caseStudyImages";
 import CaseStudies, { SectionTitle, type CaseStudy } from "./sections/CaseStudies";
@@ -72,6 +73,7 @@ const VAPortfolio: React.FC = () => (
                     <a href="#case-studies" className="text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50">See my work</a>
                     <a href="#contact" className="text-[13px] font-semibold px-4 py-2 rounded-lg border border-orange-400 !text-orange-600 hover:bg-orange-50">Contact me</a>
                 </div>
+                <PortfolioPdfLinks />
             </div>
             <div className="flex items-center justify-center shrink-0 ml-auto">
                 <img src={Images.Groot} alt="Groot" className="h-[240px]" />
