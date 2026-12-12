@@ -1,5 +1,5 @@
 import React from "react";
-import { Images } from "../assets/Assets";
+import { Images, SkillAssets } from "../assets/Assets";
 import PortfolioPdfLinks from "./PortfolioPdfLinks";
 import ContactLinks from "./ContactLinks";
 import ProjectsVA from "./sections/ProjectsVA";
@@ -48,11 +48,11 @@ const caseStudies: CaseStudy[] = [
 // While empty, the booking buttons are hidden so there's no dead link.
 const BOOKING_URL = "https://cal.com/john-rev-puno/30min";
 
-const skills: { group: string; items: string }[] = [
-    { group: "E-commerce", items: "Shopify (Liquid, theme customization, Admin API, webhooks)" },
-    { group: "Marketing Automation", items: "Klaviyo (Flows, Segments, Campaigns, personalization)" },
-    { group: "Automation / Integration", items: "n8n (webhooks, API integrations, workflow logic)" },
-    { group: "Background", items: "Full-stack development (JavaScript, API integrations, debugging)" },
+const skills: { group: string; items: string; tools: { name: string; logo: string }[] }[] = [
+    { group: "E-commerce", items: "Shopify (Liquid, theme customization, Admin API, webhooks)", tools: [{ name: "Shopify", logo: SkillAssets.Shopify }] },
+    { group: "Marketing Automation", items: "Klaviyo (Flows, Segments, Campaigns, personalization)", tools: [{ name: "Klaviyo", logo: SkillAssets.Klaviyo }] },
+    { group: "Automation / Integration", items: "n8n (webhooks, API integrations, workflow logic)", tools: [{ name: "n8n", logo: SkillAssets.N8n }] },
+    { group: "Background", items: "Full-stack development (JavaScript, API integrations, debugging)", tools: [{ name: "JavaScript", logo: SkillAssets.JavaScript }] },
 ];
 
 const VAPortfolio: React.FC = () => (
@@ -108,6 +108,14 @@ const VAPortfolio: React.FC = () => (
                     <div key={i} className="bg-white rounded-xl px-6 py-4 shadow-md text-left">
                         <div className="text-[13px] font-semibold text-orange-600">{s.group}</div>
                         <div className="text-[13px] text-gray-700">{s.items}</div>
+                        <div className="flex flex-wrap gap-2 pt-3">
+                            {s.tools.map((t, j) => (
+                                <span key={j} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-gray-200 shadow-sm">
+                                    <img src={t.logo} alt="" className="w-4 h-4 object-contain shrink-0" />
+                                    <span className="text-[11px] font-semibold text-gray-700 whitespace-nowrap">{t.name}</span>
+                                </span>
+                            ))}
+                        </div>
                     </div>
                 ))}
             </div>
