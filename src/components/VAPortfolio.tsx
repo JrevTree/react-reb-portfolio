@@ -52,7 +52,7 @@ const skills: { group: string; items: string; tools: { name: string; logo: strin
     { group: "E-commerce", items: "Shopify (Liquid, theme customization, Admin API, webhooks)", tools: [{ name: "Shopify", logo: SkillAssets.Shopify }] },
     { group: "Marketing Automation", items: "Klaviyo (Flows, Segments, Campaigns, personalization)", tools: [{ name: "Klaviyo", logo: SkillAssets.Klaviyo }] },
     { group: "Automation / Integration", items: "n8n (webhooks, API integrations, workflow logic)", tools: [{ name: "n8n", logo: SkillAssets.N8n }] },
-    { group: "Background", items: "Full-stack development (JavaScript, API integrations, debugging)", tools: [{ name: "JavaScript", logo: SkillAssets.JavaScript }] },
+    { group: "Background", items: "Full-stack development (JavaScript, React, Flutter, API integrations, debugging)", tools: [{ name: "JavaScript", logo: SkillAssets.JavaScript }, { name: "React", logo: Images.React }, { name: "Flutter", logo: Images.Flutter }] },
 ];
 
 const VAPortfolio: React.FC = () => (
