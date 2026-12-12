@@ -94,12 +94,6 @@ const VAPortfolio: React.FC = () => (
             </div>
         </div>
 
-        {/* Case studies */}
-        <div id="case-studies"><CaseStudies items={caseStudies} /></div>
-
-        {/* More n8n work (existing) */}
-        <ProjectsVA />
-
         {/* Skills */}
         <div className="flex flex-col space-y-2">
             <SectionTitle>SKILLS &amp; TOOLS</SectionTitle>
@@ -120,6 +114,12 @@ const VAPortfolio: React.FC = () => (
                 ))}
             </div>
         </div>
+
+        {/* Case studies */}
+        <div id="case-studies"><CaseStudies items={caseStudies} /></div>
+
+        {/* More n8n work (existing) */}
+        <ProjectsVA />
 
         {/* Contact */}
         <div id="contact" className="flex flex-col space-y-2">
