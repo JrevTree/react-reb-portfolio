@@ -59,12 +59,12 @@ const HackathonCard: React.FC<HackathonProps> = (props) => {
 const Hackathons: React.FC = () => {
     return <>
         <div className="items-start flex flex-col space-y-2">
-            <div className="flex flex-row items-center gap-3">
+            <div className="flex flex-row flex-wrap items-center gap-x-3 gap-y-1">
                 <div className="w-1 h-7 bg-orange-400 rounded-full" />
                 <div className="font-bold text-[24px]">HACKATHONS</div>
                 <div className="font-bold text-yellow-700 text-[16px] flex items-center">[ 4x CHAMPION ]</div>
             </div>
-            <div className="grid grid-cols-3 gap-4 items-start">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 items-start">
                 {listHackathons.map((item, index) => (
                     <HackathonCard key={index} title={item.title} place={item.place} description={item.description} techStack={item.techStack} />
                 ))}

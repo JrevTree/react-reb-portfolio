@@ -38,9 +38,9 @@ interface CategoryGroupProps {
 }
 
 const CategoryGroup: React.FC<CategoryGroupProps> = ({ label, items }) => (
-    <div className="flex flex-row items-center gap-4">
-        <span className="text-[10px] font-bold tracking-widest uppercase text-black w-[90px] shrink-0 text-right">{label}</span>
-        <div className="w-px self-stretch bg-gray-300 shrink-0" />
+    <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4">
+        <span className="text-[10px] font-bold tracking-widest uppercase text-black md:w-[90px] shrink-0 md:text-right">{label}</span>
+        <div className="hidden md:block w-px self-stretch bg-gray-300 shrink-0" />
         <div className="flex flex-wrap gap-2">
             {items.map((tech, i) => (
                 <TechPill key={i} title={tech.title} imageUri={tech.imageUri} />

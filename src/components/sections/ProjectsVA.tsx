@@ -76,18 +76,18 @@ type VAProjectCardProps = VAProjectProps;
 const FlowSection: React.FC<{ flow: FlowStep[] }> = ({ flow }) => (
     <div className="w-full flex flex-col space-y-3 pt-3 border-t border-gray-100">
         <div className="text-[13px] font-semibold text-gray-400 uppercase tracking-wide">Automation Flow</div>
-        <div className="flex flex-row items-center gap-0 flex-wrap">
+        <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-0 md:flex-wrap">
             {flow.map((s, i) => (
                 <React.Fragment key={i}>
-                    <div className="flex flex-col items-center text-center w-[90px]">
+                    <div className="flex flex-row md:flex-col items-center md:text-center gap-3 md:gap-0 md:w-[90px]">
                         <div className="w-6 h-6 rounded-full bg-orange-500 text-white text-[10px] font-bold flex items-center justify-center shrink-0">
                             {s.step}
                         </div>
-                        <div className="text-[10px] font-semibold text-gray-800 mt-1 leading-tight">{s.label}</div>
+                        <div className="text-[12px] md:text-[10px] font-semibold text-gray-800 md:mt-1 leading-tight text-left md:text-center">{s.label}</div>
                         <div className="text-[11px] text-gray-500 mt-0.5 leading-snug hidden">{s.detail}</div>
                     </div>
                     {i < flow.length - 1 && (
-                        <div className="text-orange-300 text-[14px] px-0.5 shrink-0 mb-4">→</div>
+                        <div className="hidden md:block text-orange-300 text-[14px] px-0.5 shrink-0 mb-4">→</div>
                     )}
                 </React.Fragment>
             ))}
@@ -99,10 +99,10 @@ const VAProjectCard: React.FC<VAProjectCardProps> = ({ title, description, probl
     const [lightboxAt, setLightboxAt] = useState<number | null>(null);
 
     return (
-        <div className="flex flex-col px-8 py-6 border border-orange-400 rounded-xl bg-white items-start space-y-3 shadow-orange-100 shadow-lg">
+        <div className="flex flex-col px-5 py-5 md:px-8 md:py-6 border border-orange-400 rounded-xl bg-white items-start space-y-3 shadow-orange-100 shadow-lg">
             {/* Header */}
-            <div className="flex flex-row items-center space-x-2">
-                <div className="w-3 h-3 rounded-full bg-orange-500"></div>
+            <div className="flex flex-row items-center gap-x-2">
+                <div className="w-3 h-3 rounded-full bg-orange-500 shrink-0"></div>
                 <div className="text-[18px] font-semibold">{title}</div>
             </div>
 
@@ -182,7 +182,7 @@ const ProjectsVA: React.FC = () => {
                 <div className="w-1 h-7 bg-orange-400 rounded-full" />
                 <div className="font-bold text-[24px]">N8N AUTOMATION PROJECTS</div>
             </div>
-            <div className="grid grid-cols-2 gap-4 [&>*:last-child:nth-child(odd)]:col-span-2 [&>*:last-child:nth-child(odd)]:justify-self-center [&>*:last-child:nth-child(odd)]:w-[calc(50%-0.5rem)]">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:[&>*:last-child:nth-child(odd)]:col-span-2 md:[&>*:last-child:nth-child(odd)]:justify-self-center md:[&>*:last-child:nth-child(odd)]:w-[calc(50%-0.5rem)]">
                 {listVAProjects.map((item, index) => (
                     <VAProjectCard key={index} {...item} />
                 ))}

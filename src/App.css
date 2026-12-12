@@ -41,3 +41,11 @@
 .read-the-docs {
   color: #888;
 }
+
+/* Mobile: use the full width and tighter page padding */
+@media (max-width: 767px) {
+  #root {
+    width: 100%;
+    padding: 1rem;
+  }
+}

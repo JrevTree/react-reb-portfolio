@@ -58,8 +58,8 @@ const skills: { group: string; items: string; tools: { name: string; logo: strin
 const VAPortfolio: React.FC = () => (
     <div className="space-y-8">
         {/* Hero */}
-        <div className="flex flex-row items-center gap-8 bg-white text-black rounded-xl px-12 py-10 min-h-[300px] shadow-md">
-            <div className="flex flex-col space-y-4 max-w-xl">
+        <div className="flex flex-col-reverse md:flex-row items-center gap-6 md:gap-8 bg-white text-black rounded-xl px-5 py-6 md:px-12 md:py-10 md:min-h-[300px] shadow-md">
+            <div className="flex flex-col space-y-4 w-full max-w-xl">
                 <div className="font-bold text-[22px] tracking-wide">JOHN REV PUNO</div>
                 <div className="font-bold text-[18px]">
                     I connect <span className="text-orange-400">Shopify</span>, <span className="text-orange-400">Klaviyo</span>, and <span className="text-orange-400">n8n</span> so stores run on autopilot.
@@ -67,7 +67,7 @@ const VAPortfolio: React.FC = () => (
                 <p className="text-[14px] leading-relaxed text-gray-700">
                     Helping small e-commerce brands automate order follow-ups, recover abandoned carts, and sync their tools — without hiring a full-time developer.
                 </p>
-                <div className="flex flex-row gap-3 pt-1">
+                <div className="flex flex-row flex-wrap justify-center md:justify-start gap-3 pt-1">
                     {BOOKING_URL && (
                         <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="text-[13px] font-semibold px-4 py-2 rounded-lg bg-orange-500 !text-white hover:bg-orange-600">Book a free consultation</a>
                     )}
@@ -76,15 +76,15 @@ const VAPortfolio: React.FC = () => (
                 </div>
                 <PortfolioPdfLinks />
             </div>
-            <div className="flex items-center justify-center shrink-0 ml-auto">
-                <img src={Images.Groot} alt="Groot" className="h-[240px]" />
+            <div className="flex items-center justify-center shrink-0 md:ml-auto">
+                <img src={Images.Groot} alt="Groot" className="h-[150px] md:h-[240px]" />
             </div>
         </div>
 
         {/* About */}
         <div className="flex flex-col space-y-2">
             <SectionTitle>ABOUT</SectionTitle>
-            <div className="bg-white rounded-xl px-8 py-6 shadow-md text-[14px] leading-relaxed text-gray-700 text-left">
+            <div className="bg-white rounded-xl px-5 py-5 md:px-8 md:py-6 shadow-md text-[14px] leading-relaxed text-gray-700 text-left">
                 I'm a software developer turned automation specialist. Years of working with API integrations, debugging, and workflow logic
                 mean my automations are built to be reliable, not just connected. I focus on Shopify, Klaviyo, and n8n — a specialist
                 for e-commerce brands, not a generic virtual assistant.
@@ -97,7 +97,7 @@ const VAPortfolio: React.FC = () => (
         {/* Skills */}
         <div className="flex flex-col space-y-2">
             <SectionTitle>SKILLS &amp; TOOLS</SectionTitle>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {skills.map((s, i) => (
                     <div key={i} className="bg-white rounded-xl px-6 py-4 shadow-md text-left">
                         <div className="text-[13px] font-semibold text-orange-600">{s.group}</div>
@@ -124,7 +124,7 @@ const VAPortfolio: React.FC = () => (
         {/* Contact */}
         <div id="contact" className="flex flex-col space-y-2">
             <SectionTitle>CONTACT</SectionTitle>
-            <div className="bg-white rounded-xl px-8 py-6 shadow-md flex flex-row flex-wrap items-center gap-6 text-[14px]">
+            <div className="bg-white rounded-xl px-5 py-5 md:px-8 md:py-6 shadow-md flex flex-row flex-wrap justify-center md:justify-start items-center gap-4 md:gap-6 text-[14px]">
                 {BOOKING_URL && (
                     <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="font-semibold px-4 py-2 rounded-lg bg-orange-500 !text-white hover:bg-orange-600">Book a free 30-min intro call</a>
                 )}

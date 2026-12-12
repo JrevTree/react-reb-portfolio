@@ -184,7 +184,7 @@ const ProjectCard: React.FC<ProjectProps> = ({
     };
 
     return <>
-        <div className="flex flex-col px-8 py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 h-[590px]">
+        <div className="flex flex-col px-5 py-6 md:px-8 md:py-8 border rounded-lg shadow-md border-gray-300 bg-white items-start space-y-2 md:h-[590px]">
             <div className="items-start flex flex-col">
                 <div className="flex flex-row items-left">
                     <div className="flex flex-col items-start basis-[85%]">
@@ -212,7 +212,7 @@ const ProjectCard: React.FC<ProjectProps> = ({
                                 <img
                                     src={item.src}
                                     alt={`Slide ${index}`}
-                                    className="w-auto h-100 object-contain mx-auto cursor-zoom-in"
+                                    className="w-auto h-64 md:h-100 object-contain mx-auto cursor-zoom-in"
                                     onClick={() => openLightbox(item.src)}
                                 />
                             }
@@ -220,7 +220,7 @@ const ProjectCard: React.FC<ProjectProps> = ({
                                 item.type == 'video' &&
                                 <video
                                     controls
-                                    className="w-full h-100 rounded-lg"
+                                    className="w-full h-64 md:h-100 rounded-lg"
                                 >
                                     <source src={item.src} type="video/mp4" />
                                     Your browser does not support the video tag.
@@ -258,7 +258,7 @@ const Projects: React.FC = () => {
                 <div className="font-bold text-[24px]">PROJECTS</div>
             </div>
             <div className="font-bold text-yellow-800 "></div>
-            <div className="grid grid-cols-2 gap-4 items-start">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
                 {listProjects.map((item, index) => (
                     <ProjectCard key={index} title={item.title} place={item.place} description={item.description} techStack={item.techStack}
                         listImages={item.listImages} />

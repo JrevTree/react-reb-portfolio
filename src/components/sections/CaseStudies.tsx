@@ -28,8 +28,8 @@ const Row: React.FC<{ label: string; children: React.ReactNode }> = ({ label, ch
 );
 
 const CaseStudyCard: React.FC<CaseStudy> = ({ title, problem, solution, tools, result, highlight, media = [], inProgress }) => (
-    <div className="flex flex-col px-8 py-6 border border-orange-400 rounded-xl bg-white items-start space-y-3 shadow-orange-100 shadow-lg">
-        <div className="flex flex-row items-center space-x-2">
+    <div className="flex flex-col px-5 py-5 md:px-8 md:py-6 border border-orange-400 rounded-xl bg-white items-start space-y-3 shadow-orange-100 shadow-lg">
+        <div className="flex flex-row flex-wrap items-center gap-x-2 gap-y-1">
             <div className="w-3 h-3 rounded-full bg-orange-500" />
             <div className="text-[18px] font-semibold">{title}</div>
             {inProgress && (
@@ -60,7 +60,7 @@ const CaseStudyCard: React.FC<CaseStudy> = ({ title, problem, solution, tools, r
 const CaseStudies: React.FC<{ items: CaseStudy[] }> = ({ items }) => (
     <div className="flex flex-col space-y-2">
         <SectionTitle>CASE STUDIES</SectionTitle>
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {items.map((item, i) => <CaseStudyCard key={i} {...item} />)}
         </div>
     </div>

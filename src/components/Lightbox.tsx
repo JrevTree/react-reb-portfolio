@@ -44,7 +44,7 @@ const Lightbox: React.FC<LightboxProps> = ({ images, startIndex, onClose }) => {
     }, [onClose, prev, next]);
 
     const current = images[index];
-    const navBtn = "absolute top-1/2 -translate-y-1/2 w-12 h-12 !p-0 rounded-full !bg-orange-600 hover:!bg-orange-500 hover:!border-transparent text-white text-[24px] leading-none flex items-center justify-center opacity-90 hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-white transition-opacity cursor-pointer";
+    const navBtn = "absolute top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 !p-0 rounded-full !bg-orange-600 hover:!bg-orange-500 hover:!border-transparent text-white text-[24px] leading-none flex items-center justify-center opacity-90 hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-white transition-opacity cursor-pointer";
 
     return createPortal(
         <div
@@ -52,7 +52,7 @@ const Lightbox: React.FC<LightboxProps> = ({ images, startIndex, onClose }) => {
             role="dialog"
             aria-modal="true"
             aria-label="Image viewer"
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-6"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-3 md:p-6"
             onClick={onClose}
         >
             <button ref={closeRef} type="button" aria-label="Close" onClick={onClose}
@@ -61,7 +61,7 @@ const Lightbox: React.FC<LightboxProps> = ({ images, startIndex, onClose }) => {
             </button>
 
             {images.length > 1 && (
-                <button type="button" aria-label="Previous image" onClick={e => { e.stopPropagation(); prev(); }} className={`${navBtn} left-4`}>‹</button>
+                <button type="button" aria-label="Previous image" onClick={e => { e.stopPropagation(); prev(); }} className={`${navBtn} left-2 md:left-4`}>‹</button>
             )}
 
             <figure className="flex flex-col items-center max-w-[1100px] max-h-full" onClick={e => e.stopPropagation()}>
@@ -75,7 +75,7 @@ const Lightbox: React.FC<LightboxProps> = ({ images, startIndex, onClose }) => {
             </figure>
 
             {images.length > 1 && (
-                <button type="button" aria-label="Next image" onClick={e => { e.stopPropagation(); next(); }} className={`${navBtn} right-4`}>›</button>
+                <button type="button" aria-label="Next image" onClick={e => { e.stopPropagation(); next(); }} className={`${navBtn} right-2 md:right-4`}>›</button>
             )}
         </div>,
         document.body

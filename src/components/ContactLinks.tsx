@@ -2,7 +2,7 @@ import React from "react";
 
 // Email / LinkedIn / GitHub links with round icon badges. Shared by both portfolio pages.
 const ContactLinks: React.FC = () => (
-    <div className="flex flex-row gap-4 pt-1">
+    <div className="flex flex-row flex-wrap justify-center md:justify-start gap-x-4 gap-y-3 pt-1">
         <a
             href="mailto:puno.jrev@gmail.com"
             className="flex items-center gap-2 text-[13px] text-gray-600 hover:text-orange-500 transition-colors group"

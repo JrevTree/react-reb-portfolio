@@ -23,7 +23,7 @@ const DownloadIcon = () => (
 
 // View opens the Drive viewer in a new tab; Download uses Drive's direct-download link.
 const PortfolioPdfLinks: React.FC = () => (
-    <div className="flex flex-row flex-wrap gap-3">
+    <div className="flex flex-row flex-wrap justify-center md:justify-start gap-3">
         <a href={VIEW_URL} target="_blank" rel="noopener noreferrer" className={btn}><FileIcon />View portfolio (PDF)</a>
         <a href={DOWNLOAD_URL} className={btn}><DownloadIcon />Download PDF</a>
     </div>
