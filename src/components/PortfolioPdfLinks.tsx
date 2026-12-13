@@ -1,7 +1,8 @@
 import React from "react";
 
 // The PDF lives on Google Drive (shared: anyone with the link), so updating the file there updates the site.
-const DRIVE_FILE_ID = "1SUhQb5PwsNoiKjKLWuRIL91sKiMlxvzI";
+// PDF Portfolio, PDF Portfolio link
+const DRIVE_FILE_ID = "1RuzPU5DufuYQkcyyfrWikpyrC_0aq05n";
 const VIEW_URL = `https://drive.google.com/file/d/${DRIVE_FILE_ID}/view?usp=sharing`;
 const DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${DRIVE_FILE_ID}`;
 
