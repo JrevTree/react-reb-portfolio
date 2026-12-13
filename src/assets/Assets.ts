@@ -181,12 +181,14 @@ import SkillShopify from "./skills/shopify.svg";
 import SkillKlaviyo from "./skills/klaviyo.png";
 import SkillN8n from "./skills/n8n.svg";
 import SkillJavaScript from "./skills/javascript.svg";
+import SkillClaude from "./skills/claude.svg";
 
 export const SkillAssets = {
     Shopify: SkillShopify,
     Klaviyo: SkillKlaviyo,
     N8n: SkillN8n,
     JavaScript: SkillJavaScript,
+    Claude: SkillClaude,
 }
 
 

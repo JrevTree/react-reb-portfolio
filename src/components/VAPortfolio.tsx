@@ -50,8 +50,8 @@ const BOOKING_URL = "https://cal.com/john-rev-puno/30min";
 
 const skills: { group: string; items: string; tools: { name: string; logo: string }[] }[] = [
     { group: "E-commerce", items: "Shopify (Liquid, theme customization, Admin API, webhooks)", tools: [{ name: "Shopify", logo: SkillAssets.Shopify }] },
-    { group: "Marketing Automation", items: "Klaviyo (Flows, Segments, Campaigns, personalization)", tools: [{ name: "Klaviyo", logo: SkillAssets.Klaviyo }] },
-    { group: "Automation / Integration", items: "n8n (webhooks, API integrations, workflow logic)", tools: [{ name: "n8n", logo: SkillAssets.N8n }] },
+    { group: "Marketing & Automation", items: "Klaviyo (Flows, Segments, Campaigns, personalization) · n8n (webhooks, API integrations, workflow logic)", tools: [{ name: "Klaviyo", logo: SkillAssets.Klaviyo }, { name: "n8n", logo: SkillAssets.N8n }] },
+    { group: "AI", items: "Claude (AI-assisted building, prompt design, and AI agents in automation workflows)", tools: [{ name: "Claude", logo: SkillAssets.Claude }] },
     { group: "Background", items: "Full-stack development (JavaScript, React, Flutter, API integrations, debugging)", tools: [{ name: "JavaScript", logo: SkillAssets.JavaScript }, { name: "React", logo: Images.React }, { name: "Flutter", logo: Images.Flutter }] },
 ];
 
