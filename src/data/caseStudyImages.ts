@@ -1,4 +1,4 @@
-import { Flow1Assets, Flow2Assets, Flow3Assets } from "../assets/Assets";
+import { Flow1Assets, Flow2Assets, Flow3Assets, Flow4Assets } from "../assets/Assets";
 
 export interface CaseImage {
     src: string;
@@ -65,5 +65,25 @@ export const segmentedCampaignImages: CaseImage[] = [
     {
         src: Flow3Assets.SendConfirmation,
         caption: "Campaign scheduled to the segment: 2 recipients, Smart Sending off.",
+    },
+];
+
+// Order: the workflow -> sheet log -> team notification -> Klaviyo profile updated.
+export const integrationImages: CaseImage[] = [
+    {
+        src: Flow4Assets.N8nFlow,
+        caption: "The n8n workflow: Shopify Trigger → Google Sheets → Discord → Klaviyo profile lookup → Klaviyo profile update.",
+    },
+    {
+        src: Flow4Assets.GoogleSheetLogs,
+        caption: "Every paid order automatically logged to a Google Sheet.",
+    },
+    {
+        src: Flow4Assets.DiscordMessage,
+        caption: "The team gets an instant Discord notification the moment an order comes in.",
+    },
+    {
+        src: Flow4Assets.CustomProperties,
+        caption: "The customer's Klaviyo profile updated with their last order value and date.",
     },
 ];

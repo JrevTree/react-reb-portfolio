@@ -188,3 +188,16 @@ export const SkillAssets = {
     N8n: SkillN8n,
     JavaScript: SkillJavaScript,
 }
+
+
+import Flow4N8nFlow from "./klaviyo/flow4/n8n_flow.png";
+import Flow4GoogleSheetLogs from "./klaviyo/flow4/google_sheet_logs.png";
+import Flow4DiscordMessage from "./klaviyo/flow4/discord_message.png";
+import Flow4CustomProperties from "./klaviyo/flow4/custom_properties.png";
+
+export const Flow4Assets = {
+    N8nFlow: Flow4N8nFlow,
+    GoogleSheetLogs: Flow4GoogleSheetLogs,
+    DiscordMessage: Flow4DiscordMessage,
+    CustomProperties: Flow4CustomProperties,
+}

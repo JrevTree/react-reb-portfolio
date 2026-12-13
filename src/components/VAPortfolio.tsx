@@ -3,7 +3,7 @@ import { Images, SkillAssets } from "../assets/Assets";
 import PortfolioPdfLinks from "./PortfolioPdfLinks";
 import ContactLinks from "./ContactLinks";
 import ProjectsVA from "./sections/ProjectsVA";
-import { postPurchaseImages, abandonedCartImages, segmentedCampaignImages } from "../data/caseStudyImages";
+import { postPurchaseImages, abandonedCartImages, segmentedCampaignImages, integrationImages } from "../data/caseStudyImages";
 import CaseStudies, { SectionTitle, type CaseStudy } from "./sections/CaseStudies";
 
 // Add screenshots to a case study with `media` (see src/data/caseStudyImages.ts).
@@ -36,11 +36,11 @@ const caseStudies: CaseStudy[] = [
     },
     {
         title: "Shopify + Klaviyo + n8n Integration",
-        problem: "Business owners juggle several tools with no single view of what's happening.",
-        solution: "n8n listens for new Shopify orders via webhook, logs the details to a Google Sheet or sends a Slack/Discord notification, and can update a custom property on the Klaviyo profile.",
-        tools: ["Shopify", "Klaviyo", "n8n"],
-        result: "Connects the tools without manual data entry.",
-        inProgress: true,
+        problem: "Business owners juggle several tools with no single view of what's happening — a new order in Shopify doesn't automatically alert the team or feed into marketing automation.",
+        solution: "n8n listens for new Shopify orders via webhook, logs the order details to a Google Sheet, sends a real-time Discord notification to the team, then looks up the customer's Klaviyo profile and updates it with custom last_order_value and last_order_date properties — extending Klaviyo's native order tracking so marketing flows can segment and personalize around a customer's most recent purchase.",
+        tools: ["Shopify", "Klaviyo", "n8n", "Google Sheets", "Discord"],
+        media: integrationImages,
+        result: "Connects the tools without manual data entry — every paid order is logged, the team is notified instantly, and Klaviyo gains a ready-to-use property for building targeted email segments (e.g. recent high-value customers, or win-back flows for lapsed buyers).",
     },
 ];
 
